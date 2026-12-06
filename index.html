@@ -1,0 +1,1160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一品探花楼_古风探案剧集_悬疑短剧与评书档案</title>
+<meta name="description" content="一品探花楼聚焦古风探案剧集与悬疑短剧，收录剧集卡片、分集更新、深度解析、探花楼评书档案与观剧指南，适合古装悬疑爱好者与短剧追更观众查阅。">
+<meta name="keywords" content="古风探案剧,悬疑短剧,探花楼评书,古装推理,分集剧情">
+<style>
+:root{
+  --ink:#1b1a17;
+  --ink-2:#3a372f;
+  --muted:#6d6656;
+  --paper:#f6f1e6;
+  --paper-2:#efe7d6;
+  --card:#fffdf8;
+  --line:#ddd2bb;
+  --line-2:#c9bca0;
+  --brand:#7a1f2b;
+  --brand-2:#a8323f;
+  --gold:#b8892f;
+  --gold-soft:#e6cf9a;
+  --jade:#2f5d52;
+  --shadow:0 2px 0 rgba(0,0,0,.03),0 10px 24px -16px rgba(60,40,10,.35);
+  --r-s:4px;
+  --r-m:8px;
+  --r-l:14px;
+  --sticky:104px;
+  --maxw:1320px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 500px at 50% -200px,#fbf6ea 0%,rgba(251,246,234,0) 70%),
+    var(--paper);
+  color:var(--ink);
+  font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* ---------- 吸顶公告条 ---------- */
+.notice{
+  background:linear-gradient(90deg,#5f1620,#7a1f2b 45%,#5f1620);
+  color:#f6e7c8;
+  font-size:13.5px;
+  letter-spacing:.2px;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;min-height:38px;flex-wrap:wrap}
+.notice .tag{
+  background:rgba(246,231,200,.16);
+  border:1px solid rgba(246,231,200,.4);
+  border-radius:999px;
+  padding:1px 10px;
+  font-size:12px;
+  white-space:nowrap;
+}
+.notice a{color:#ffe9b8;border-bottom:1px dotted rgba(255,233,184,.6)}
+.notice a:hover{color:#fff}
+
+/* ---------- 页头 ---------- */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,245,235,.96);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  display:flex;align-items:center;gap:22px;
+  min-height:66px;padding:8px 0;
+}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.brand-mark{
+  width:40px;height:40px;flex-shrink:0;
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text .cn{
+  font-size:20px;font-weight:700;letter-spacing:2px;color:var(--brand);
+}
+.brand-text .en{
+  font-size:10px;letter-spacing:2.4px;color:var(--muted);text-transform:uppercase;
+}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:6px 11px;border-radius:999px;font-size:14.5px;color:var(--ink-2);
+  white-space:nowrap;transition:.18s;
+}
+.nav a:hover{background:var(--paper-2);color:var(--brand)}
+.head-tools{display:flex;align-items:center;gap:8px}
+.search{
+  display:flex;align-items:center;border:1px solid var(--line-2);
+  border-radius:999px;background:var(--card);padding:2px 4px 2px 12px;
+}
+.search input{
+  border:0;background:transparent;width:130px;padding:5px 0;font-size:13.5px;
+  font-family:inherit;color:var(--ink);outline:none;
+}
+.search button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  font-size:12.5px;padding:5px 12px;cursor:pointer;letter-spacing:1px;
+}
+.menu-btn{display:none}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    linear-gradient(180deg,#fdf9ef 0%,#f6f1e6 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    repeating-linear-gradient(90deg,rgba(184,137,47,.07) 0 1px,transparent 1px 56px);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:36px;align-items:center;padding:46px 0 44px;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:3px;color:var(--gold);
+  border:1px solid var(--gold-soft);border-radius:999px;padding:3px 14px;
+  background:rgba(184,137,47,.06);
+}
+.hero h1{
+  font-size:clamp(34px,4.6vw,54px);
+  letter-spacing:6px;color:var(--brand);
+  margin:16px 0 6px;font-weight:700;
+}
+.hero .sub{
+  font-size:15px;letter-spacing:1.5px;color:var(--muted);margin-bottom:16px;
+}
+.hero p.lead{
+  font-size:16px;color:var(--ink-2);max-width:52ch;margin:0 0 22px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:10px 22px;border-radius:var(--r-s);font-size:14.5px;letter-spacing:1.5px;
+  border:1px solid transparent;cursor:pointer;transition:.18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-2)}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--line-2)}
+.btn-ghost:hover{background:var(--paper-2)}
+.hero-facts{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.hero-facts div{display:flex;flex-direction:column}
+.hero-facts b{font-size:20px;color:var(--brand);letter-spacing:1px}
+.hero-facts span{font-size:12.5px;color:var(--muted);letter-spacing:1px}
+
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 24px rgba(80,50,10,.14))}
+
+/* ---------- 三栏布局 ---------- */
+.layout{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 250px;
+  gap:28px;
+  padding:34px 0 10px;
+  align-items:start;
+}
+.rail{position:sticky;top:var(--sticky);display:flex;flex-direction:column;gap:18px}
+.rail-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-m);
+  padding:14px 14px 12px;box-shadow:var(--shadow);
+}
+.rail-box h3{
+  font-size:13px;letter-spacing:3px;color:var(--gold);margin-bottom:10px;
+  padding-bottom:8px;border-bottom:1px dashed var(--line);
+}
+.chan-list a{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  padding:7px 8px;border-radius:var(--r-s);font-size:14px;color:var(--ink-2);
+  transition:.16s;
+}
+.chan-list a:hover{background:var(--paper-2);color:var(--brand)}
+.chan-list a i{
+  font-style:normal;font-size:11px;color:var(--muted);
+  background:var(--paper-2);border-radius:999px;padding:0 7px;line-height:18px;
+}
+.rank-list li{display:flex;gap:9px;padding:8px 2px;border-bottom:1px dotted var(--line);font-size:13.6px}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .no{
+  flex-shrink:0;width:19px;height:19px;border-radius:var(--r-s);
+  background:var(--paper-2);color:var(--muted);font-size:11.5px;
+  display:grid;place-items:center;margin-top:3px;font-family:system-ui,sans-serif;
+}
+.rank-list li:nth-child(-n+3) .no{background:var(--brand);color:#fff}
+.rank-list .t{flex:1;line-height:1.5}
+.rank-list .t small{display:block;color:var(--muted);font-size:11.5px}
+.live-dot{
+  display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--brand-2);
+  margin-right:5px;vertical-align:1px;animation:pulse 1.6s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+
+.main-col{min-width:0;display:flex;flex-direction:column;gap:30px}
+section{scroll-margin-top:var(--sticky)}
+
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);
+  padding:22px 24px;box-shadow:var(--shadow);
+}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-head h2{
+  font-size:21px;letter-spacing:2px;color:var(--ink);position:relative;
+  padding-left:14px;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:3px;
+  background:linear-gradient(180deg,var(--brand),var(--gold));border-radius:2px;
+}
+.sec-head .hint{font-size:12.5px;color:var(--muted);letter-spacing:1px}
+.sec-desc{font-size:14px;color:var(--muted);margin:0 0 16px}
+.panel > p{color:var(--ink-2);font-size:15px}
+
+/* 概览 */
+.overview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.ov-item{
+  border:1px solid var(--line);border-radius:var(--r-m);padding:12px 14px;
+  background:linear-gradient(180deg,#fffdf8,#fbf6ea);
+}
+.ov-item b{display:block;font-size:14.5px;color:var(--brand);margin-bottom:4px;letter-spacing:1px}
+.ov-item span{font-size:13px;color:var(--muted);line-height:1.65}
+
+/* 精选卡片 */
+.card-filter{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}
+.chip{
+  border:1px solid var(--line-2);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:4px 14px;font-size:13px;cursor:pointer;transition:.16s;
+  letter-spacing:.5px;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;
+  background:var(--card);display:flex;flex-direction:column;transition:.18s;
+}
+.card:hover{transform:translateY(-2px);border-color:var(--line-2);box-shadow:0 12px 26px -18px rgba(90,50,10,.5)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .type{
+  position:absolute;left:8px;top:8px;background:rgba(27,26,23,.78);color:#f4e6c4;
+  font-size:11.5px;padding:1px 8px;border-radius:999px;letter-spacing:1px;
+}
+.card .body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:15.5px;letter-spacing:.8px;color:var(--ink)}
+.card .desc{font-size:13px;color:var(--muted);line-height:1.7;flex:1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{
+  font-size:11.5px;color:var(--jade);background:rgba(47,93,82,.08);
+  border-radius:var(--r-s);padding:1px 7px;
+}
+.card .meta{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;
+}
+.card .meta b{color:var(--gold);font-family:system-ui,sans-serif}
+.empty-tip{display:none;padding:22px;text-align:center;color:var(--muted);font-size:14px;border:1px dashed var(--line-2);border-radius:var(--r-m)}
+
+/* 最新更新 */
+.update-list li{
+  display:grid;grid-template-columns:66px 1fr auto;gap:14px;align-items:center;
+  padding:11px 4px;border-bottom:1px dashed var(--line);
+}
+.update-list li:last-child{border-bottom:0}
+.update-list .time{font-size:12px;color:var(--gold);letter-spacing:1px;font-family:system-ui,sans-serif}
+.update-list .name{font-size:14.6px;color:var(--ink)}
+.update-list .name small{color:var(--muted);font-size:12.5px;margin-left:6px}
+.update-list .state{font-size:12px;color:var(--jade);white-space:nowrap}
+.update-list .state.hot{color:var(--brand-2)}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cat{
+  border:1px solid var(--line);border-radius:var(--r-m);padding:13px 14px;
+  background:linear-gradient(160deg,#fffdf8,#f8f2e4);transition:.18s;display:block;
+}
+.cat:hover{border-color:var(--brand);background:#fff}
+.cat b{display:block;font-size:15px;color:var(--brand);letter-spacing:1px;margin-bottom:3px}
+.cat span{font-size:12.5px;color:var(--muted)}
+
+/* 深度解析 */
+.deep h3{
+  font-size:16.5px;color:var(--ink);margin:22px 0 8px;letter-spacing:1px;
+  padding-left:11px;border-left:2px solid var(--gold);
+}
+.deep h3:first-of-type{margin-top:12px}
+.deep p{font-size:15px;color:var(--ink-2);margin:0 0 10px}
+.deep ul{display:flex;flex-direction:column;gap:8px;margin:6px 0 12px}
+.deep ul li{
+  font-size:14.5px;color:var(--ink-2);padding-left:16px;position:relative;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;
+  border-radius:50%;background:var(--gold);
+}
+.deep ul li b{color:var(--brand);font-weight:600}
+.compare{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);
+  border-radius:var(--r-m);overflow:hidden;margin:12px 0;
+}
+.compare > div{padding:13px 15px}
+.compare > div:first-child{border-right:1px solid var(--line);background:rgba(184,137,47,.05)}
+.compare h4{font-size:14px;color:var(--brand);letter-spacing:1px;margin-bottom:6px}
+.compare p{font-size:13.5px;color:var(--muted);margin:0}
+
+/* 指南步骤 */
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.steps li{
+  counter-increment:s;position:relative;padding:12px 14px 12px 52px;
+  border:1px solid var(--line);border-radius:var(--r-m);background:#fffdf8;
+}
+.steps li::before{
+  content:counter(s,decimal-leading-zero);position:absolute;left:14px;top:12px;
+  font-family:system-ui,sans-serif;font-size:14px;color:#fff;background:var(--brand);
+  width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+}
+.steps b{display:block;font-size:14.8px;color:var(--ink);margin-bottom:3px;letter-spacing:.6px}
+.steps span{font-size:13.4px;color:var(--muted);line-height:1.7}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line);border-radius:var(--r-m);background:#fffdf8;
+  margin-bottom:10px;padding:0 16px;
+}
+.faq details[open]{border-color:var(--gold-soft);background:#fff}
+.faq summary{
+  cursor:pointer;list-style:none;padding:13px 0;font-size:15px;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"＋";color:var(--brand);font-size:15px;flex-shrink:0;transition:.2s;
+}
+.faq details[open] summary::after{content:"－"}
+.faq p{font-size:14px;color:var(--muted);margin:0 0 14px;line-height:1.8}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.cmt{
+  border:1px solid var(--line);border-radius:var(--r-m);padding:12px 14px;background:#fffdf8;
+}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{
+  width:26px;height:26px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(140deg,var(--gold-soft),var(--brand-2));
+  color:#fff;font-size:12px;display:grid;place-items:center;font-family:system-ui,sans-serif;
+}
+.cmt .who b{font-size:13px;color:var(--ink)}
+.cmt .who i{font-style:normal;font-size:11px;color:var(--muted)}
+.cmt p{font-size:13.4px;color:var(--ink-2);margin:0;line-height:1.75}
+.cmt .ref{color:var(--brand);font-size:12.5px}
+
+/* 资讯 */
+.news-list li{
+  display:grid;grid-template-columns:120px 1fr;gap:16px;
+  padding:13px 0;border-bottom:1px dashed var(--line);
+}
+.news-list li:last-child{border-bottom:0}
+.news-list img{width:120px;height:80px;object-fit:cover;border-radius:var(--r-s)}
+.news-list h4{font-size:15px;color:var(--ink);margin-bottom:3px;letter-spacing:.5px}
+.news-list p{font-size:13.2px;color:var(--muted);margin:0}
+.news-list time{font-size:11.5px;color:var(--gold);font-family:system-ui,sans-serif;letter-spacing:1px}
+
+/* 相关推荐 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.rec-tags a{
+  border:1px dashed var(--line-2);border-radius:999px;padding:5px 15px;
+  font-size:13.5px;color:var(--ink-2);background:#fffdf8;transition:.16s;
+}
+.rec-tags a:hover{border-style:solid;border-color:var(--brand);color:var(--brand);background:#fff}
+
+/* 时间线 */
+.timeline{position:relative;margin-top:16px;padding-left:20px}
+.timeline::before{content:"";position:absolute;left:5px;top:4px;bottom:4px;width:2px;background:linear-gradient(180deg,var(--gold-soft),var(--line))}
+.timeline li{position:relative;padding:0 0 16px 8px}
+.timeline li::before{
+  content:"";position:absolute;left:-20px;top:8px;width:9px;height:9px;border-radius:50%;
+  background:var(--card);border:2px solid var(--brand);
+}
+.timeline time{font-size:12px;color:var(--gold);letter-spacing:1px;font-family:system-ui,sans-serif}
+.timeline b{display:block;font-size:14.5px;color:var(--ink);margin:2px 0}
+.timeline span{font-size:13.2px;color:var(--muted);line-height:1.7}
+
+/* 页尾 */
+.site-foot{
+  margin-top:44px;border-top:1px solid var(--line);
+  background:linear-gradient(180deg,#f3ecdd,#ece3d0);
+}
+.foot-top{
+  display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px;padding:34px 0 26px;
+}
+.foot-brand .brand-text .cn{font-size:19px}
+.foot-brand p{font-size:13.5px;color:var(--muted);margin:12px 0 0;max-width:32ch;line-height:1.8}
+.foot-col h4{font-size:13px;letter-spacing:2.5px;color:var(--gold);margin-bottom:10px}
+.foot-col a{display:block;font-size:13.5px;color:var(--ink-2);padding:3px 0;transition:.15s}
+.foot-col a:hover{color:var(--brand)}
+.foot-bottom{
+  border-top:1px solid var(--line-2);padding:14px 0 26px;
+  font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+
+/* 搜索无结果 */
+.search-note{
+  display:none;font-size:13px;color:var(--brand);margin-top:10px;
+}
+.search-note.on{display:block}
+
+/* 响应式 */
+@media (max-width:1080px){
+  .layout{grid-template-columns:170px minmax(0,1fr);gap:24px}
+  .rail-right{grid-column:1 / -1;position:static;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:24px}
+  .hero-art{max-width:420px}
+}
+@media (max-width:880px){
+  .nav{display:none}
+  .menu-btn{
+    display:inline-flex;margin-left:auto;align-items:center;gap:6px;
+    border:1px solid var(--line-2);background:var(--card);border-radius:999px;
+    padding:6px 14px;font-size:13.5px;color:var(--ink-2);cursor:pointer;
+  }
+  .nav.open{
+    display:flex;flex-direction:column;gap:2px;width:100%;
+    margin:6px 0 10px;padding:8px;background:var(--card);
+    border:1px solid var(--line);border-radius:var(--r-m);
+  }
+  .nav.open a{padding:8px 10px}
+  .head-inner{flex-wrap:wrap}
+  .head-tools{width:100%;order:3;justify-content:space-between}
+  .search input{width:100%}
+  .search{flex:1;margin-right:8px}
+}
+@media (max-width:740px){
+  :root{--sticky:112px}
+  .layout{grid-template-columns:1fr;padding-top:24px}
+  .rail-left{position:static;order:2}
+  .main-col{order:1}
+  .rail-right{order:3;grid-template-columns:1fr}
+  .chan-list{display:flex;flex-wrap:wrap;gap:6px}
+  .chan-list a{flex:1 1 46%}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .cmt-grid{grid-template-columns:1fr}
+  .compare{grid-template-columns:1fr}
+  .compare > div:first-child{border-right:0;border-bottom:1px solid var(--line)}
+  .overview-grid{grid-template-columns:1fr}
+  .update-list li{grid-template-columns:1fr;gap:4px}
+  .news-list li{grid-template-columns:1fr}
+  .news-list img{width:100%;height:150px}
+  .foot-top{grid-template-columns:1fr 1fr;gap:22px}
+  .panel{padding:18px 16px}
+  .hero-inner{padding:32px 0}
+  .hero h1{letter-spacing:3px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice" role="status">
+  <div class="wrap">
+    <span class="tag">更新</span>
+    <span>十二月新档：《墨砚沉冤录》全 12 集上线，《一品探花楼·评书卷》第 40 回已解封。</span>
+    <a href="#updates">查看分集动态 →</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top" aria-label="一品探花楼 首页">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#a8323f"/><stop offset="1" stop-color="#6d1a26"/>
+          </linearGradient>
+        </defs>
+        <path d="M24 3 42 12v13c0 10-7.6 17.4-18 20C13.6 42.4 6 35 6 25V12Z" fill="url(#lg1)"/>
+        <path d="M24 6.5 38.5 13.4v11.5c0 8.2-6.2 14.4-14.5 16.7C15.7 39.3 9.5 33.1 9.5 24.9V13.4Z" fill="none" stroke="#e6cf9a" stroke-width="1.1"/>
+        <path d="M16 22h16M24 15v16" stroke="#f4e6c4" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="24" cy="22" r="8.2" fill="none" stroke="#e6cf9a" stroke-width="1.1"/>
+        <path d="M17 33h14" stroke="#e6cf9a" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="cn">一品探花楼</span>
+        <span class="en">TANHUA TOWER</span>
+      </span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">频道</button>
+
+    <nav class="nav" id="mainNav" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选剧集</a>
+      <a href="#updates">分集动态</a>
+      <a href="#cats">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观剧指南</a>
+      <a href="#faq">问答</a>
+      <a href="#comments">楼中评</a>
+      <a href="#news">资讯</a>
+    </nav>
+
+    <div class="head-tools">
+      <form class="search" role="search" onsubmit="return false;">
+        <input id="q" type="search" placeholder="搜剧名 / 类型 / 关键词" aria-label="站内搜索剧集与条目">
+        <button type="button" id="qBtn">查找</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow">古风探案 · 悬疑短剧 · 评书档案</span>
+        <h1 id="heroTitle">一品探花楼</h1>
+        <p class="sub">一案一楼，一卷一评 · 古装推理与短剧追更档案库</p>
+        <p class="lead">这里收着古风探案剧的分集脉络、单元案件的推理结构、评书连载的回目进度，以及短剧观众真实的取舍口径——从《墨砚沉冤录》到《簪花录·夜巡》，按类型与节奏挑剧，不盲追。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">进入精选剧集</a>
+          <a class="btn btn-ghost" href="#guide">看观剧指南</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>168</b><span>收录条目</span></div>
+          <div><b>42</b><span>评书回目</span></div>
+          <div><b>9</b><span>探案垂类</span></div>
+          <div><b>12</b><span>本周新上</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 330" role="img">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f7efdd"/><stop offset="1" stop-color="#eddfc4"/>
+            </linearGradient>
+            <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8d2531"/><stop offset="1" stop-color="#5f1620"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="420" height="330" rx="14" fill="url(#sky)"/>
+          <circle cx="332" cy="66" r="30" fill="#f0d79b" opacity=".85"/>
+          <g opacity=".5" stroke="#c9bca0" stroke-width="1">
+            <line x1="0" y1="248" x2="420" y2="248"/>
+          </g>
+          <!-- 楼阁 -->
+          <g>
+            <path d="M96 132 L210 92 L324 132 Z" fill="url(#roof)"/>
+            <path d="M78 140 L210 96 L342 140 L342 150 L78 150 Z" fill="#6d1a26"/>
+            <rect x="112" y="150" width="196" height="82" fill="#f4e6c4" stroke="#c9bca0"/>
+            <path d="M96 232 L210 196 L324 232 Z" fill="url(#roof)"/>
+            <path d="M84 238 L210 200 L336 238 L336 246 L84 246 Z" fill="#6d1a26"/>
+            <rect x="122" y="246" width="176" height="6" fill="#b8892f"/>
+            <g fill="#5f1620">
+              <rect x="132" y="160" width="20" height="62" rx="2"/>
+              <rect x="166" y="160" width="20" height="62" rx="2"/>
+              <rect x="224" y="160" width="20" height="62" rx="2"/>
+              <rect x="258" y="160" width="20" height="62" rx="2"/>
+            </g>
+            <rect x="196" y="156" width="28" height="66" rx="3" fill="#7a1f2b"/>
+            <rect x="204" y="252" width="12" height="26" fill="#6d1a26"/>
+            <circle cx="210" cy="112" r="7" fill="#e6cf9a"/>
+          </g>
+          <!-- 灯笼 -->
+          <g stroke="#b8892f" stroke-width="1.2">
+            <line x1="150" y1="150" x2="150" y2="162"/>
+            <line x1="270" y1="150" x2="270" y2="162"/>
+          </g>
+          <ellipse cx="150" cy="172" rx="8" ry="11" fill="#a8323f"/>
+          <ellipse cx="270" cy="172" rx="8" ry="11" fill="#a8323f"/>
+          <!-- 卷轴 -->
+          <g transform="translate(28,254)">
+            <rect x="0" y="0" width="70" height="42" rx="4" fill="#fffdf8" stroke="#c9bca0"/>
+            <line x1="9" y1="12" x2="61" y2="12" stroke="#c9bca0"/>
+            <line x1="9" y1="21" x2="61" y2="21" stroke="#ddd2bb"/>
+            <line x1="9" y1="30" x2="44" y2="30" stroke="#ddd2bb"/>
+            <rect x="-5" y="0" width="6" height="42" rx="3" fill="#b8892f"/>
+          </g>
+          <g transform="translate(322,258)">
+            <circle cx="20" cy="20" r="18" fill="#fffdf8" stroke="#c9bca0"/>
+            <path d="M20 9 L24 18 L33 19 L26 25 L28 34 L20 29 L12 34 L14 25 L7 19 L16 18 Z" fill="#b8892f" opacity=".7"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏布局 -->
+  <div class="wrap layout">
+
+    <!-- 左频道栏 -->
+    <aside class="rail rail-left" aria-label="频道索引">
+      <div class="rail-box">
+        <h3>频道索引</h3>
+        <nav class="chan-list" aria-label="内容频道">
+          <a href="#picks">古装推理 <i>26</i></a>
+          <a href="#picks">单元探案 <i>34</i></a>
+          <a href="#picks">公堂审案 <i>18</i></a>
+          <a href="#picks">江湖奇案 <i>22</i></a>
+          <a href="#picks">宅门谜案 <i>15</i></a>
+          <a href="#picks">女性探官 <i>13</i></a>
+          <a href="#deep">评书回目 <i>42</i></a>
+          <a href="#guide">追更节奏 <i>9</i></a>
+          <a href="#news">行业动态 <i>11</i></a>
+        </nav>
+      </div>
+      <div class="rail-box">
+        <h3>楼内速览</h3>
+        <ul class="rank-list">
+          <li><span class="no">1</span><span class="t">墨砚沉冤录<small>单元案 · 更新至第 9 集</small></span></li>
+          <li><span class="no">2</span><span class="t">簪花录·夜巡<small>女性探官 · 评分 8.9</small></span></li>
+          <li><span class="no">3</span><span class="t">青瓷碎案<small>宅门谜案 · 全 10 集完结</small></span></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="main-col">
+
+      <!-- 1 领域概览 -->
+      <section class="panel" id="overview" aria-labelledby="ovTitle">
+        <div class="sec-head">
+          <h2 id="ovTitle">古风探案短剧的版图</h2>
+          <span class="hint">先弄清方向，再决定追哪一部</span>
+        </div>
+        <p>古风探案剧并非单一类型，它由几条脉络交织而成：以单元案件推进的“一集一案”，靠长线主线串联的“大案套小案”，以及把公堂审案、勘验推理作为核心看点的庭审流派。短剧形态的兴起让节奏被进一步压缩，一集往往只有十几分钟，开场即案发，结尾留钩子，对观众的信息抓取能力要求更高。一品探花楼收录的条目里，单元探案占比最高，常见结构是“三集一案、五案一主线”；女性探官题材近两年增长明显，验尸、验伤、验毒的专业细节成为新的比较维度。评书连载是另一条支线，把已经完结的剧集改写成回目体，用听觉叙事补足画面之外的推理留白。当下值得关注的方向有三个：一是以器物鉴定为核心的“物证流”，二是以口供矛盾为切口的“对质流”，三是以地方志、案牍档案为背景的“史料流”。三者对观众的耐心要求不同，选剧前先判断自己更愿意跟着哪类线索走。</p>
+        <div class="overview-grid">
+          <div class="ov-item"><b>单元探案</b><span>三集一案，案件独立、主线缓推，适合碎片时间追更。</span></div>
+          <div class="ov-item"><b>物证鉴定</b><span>围绕瓷器、墨砚、织物做鉴定推理，细节密度高。</span></div>
+          <div class="ov-item"><b>评书回目</b><span>已完结剧集的听觉改写，适合通勤与睡前听。</span></div>
+        </div>
+      </section>
+
+      <!-- 2 精选内容 -->
+      <section class="panel" id="picks" aria-labelledby="pickTitle">
+        <div class="sec-head">
+          <h2 id="pickTitle">精选剧集与评书条目</h2>
+          <span class="hint">按类型筛选，看看当下可追的具体作品</span>
+        </div>
+        <p class="sec-desc">以下条目均为可检索的具体剧名与评书回目，每条附类型、看点与更新状态。</p>
+
+        <div class="card-filter" role="group" aria-label="按类型筛选剧集">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="单元探案" aria-pressed="false">单元探案</button>
+          <button class="chip" data-filter="宅门谜案" aria-pressed="false">宅门谜案</button>
+          <button class="chip" data-filter="女性探官" aria-pressed="false">女性探官</button>
+          <button class="chip" data-filter="江湖奇案" aria-pressed="false">江湖奇案</button>
+          <button class="chip" data-filter="评书连载" aria-pressed="false">评书连载</button>
+        </div>
+
+        <div class="card-grid" id="cardGrid">
+          <article class="card" data-type="单元探案">
+            <div class="thumb"><img src="https://picsum.photos/seed/tanhua-moyan01/400/300" width="400" height="300" loading="lazy" alt="墨砚沉冤录剧集封面：案桌与墨砚特写"><span class="type">单元探案</span></div>
+            <div class="body">
+              <h3>墨砚沉冤录</h3>
+              <p class="desc">以砚台铭文断案，前三集围绕一方赝品端砚展开，把伪造年号与科场舞弊连成一条线，推理靠实物比对而非口供。</p>
+              <div class="tags"><span>物证流</span><span>科场案</span><span>三集一案</span></div>
+              <div class="meta"><span>更新至第 9 集</span><b>9.1</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="女性探官">
+            <div class="thumb"><img src="https://picsum.photos/seed/tanhua-zanhua02/400/300" width="400" height="300" loading="lazy" alt="簪花录夜巡剧集封面：夜巡女官剪影"><span class="type">女性探官</span></div>
+            <div class="body">
+              <h3>簪花录·夜巡</h3>
+              <p class="desc">女主以仵作出身入夜巡司，验伤与验毒段落写得很细，第一案的银针试毒失准成为整季伏笔，适合喜欢慢推细节的观众。</p>
+              <div class="tags"><span>仵作</span><span>验毒</span><span>主线伏笔</span></div>
+              <div class="meta"><span>全 16 集 · 已完结</span><b>8.9</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="宅门谜案">
+            <div class="thumb"><img src="https://picsum.photos/seed/tanhua-qingci03/400/300" width="400" height="300" loading="lazy" alt="青瓷碎案剧集封面：碎裂的青瓷瓶"><span class="type">宅门谜案</span></div>
+            <div class="body">
+              <h3>青瓷碎案</h3>
+              <p class="desc">一只汝窑残器牵出分家之争，全剧几乎不出现公堂，全靠宅内人物关系推演，适合喜欢群像与动机分析的观众。</p>
+              <div class="tags"><span>群像</span><span>动机分析</span><span>家族争产</span></div>
+              <div class="meta"><span>全 10 集 · 已完结</span><b>8.4</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="江湖奇案">
+            <div class="thumb"><img src="https://picsum.photos/seed/tanhua-jianying04/400/300" width="400" height="300" loading="lazy" alt="剑影十三楼剧集封面：夜色中的高楼与剑影"><span class="type">江湖奇案</span></div>
+            <div class="body">
+              <h3>剑影十三楼</h3>
+              <p class="desc">镖局连环失踪案，凶手身份藏在一份走货清单里。动作戏不多，靠地形图与时间差还原作案路径，是本季推理密度较高的一部。</p>
+              <div class="tags"><span>时间差</span><span>镖局</span><span>地形推理</span></div>
+              <div class="meta"><span>更新至第 6 集</span><b>8.7</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="单元探案">
+            <div class="thumb"><img src="https://picsum.photos/seed/tanhua-gongtang05/400/300" width="400" height="300" loading="lazy" alt="公堂对质录剧集封面：公堂审案场景"><span class="type">单元探案</span></div>
+            <div class="body">
+              <h3>公堂对质录</h3>
+              <p class="desc">一集一场对质，逻辑胜负取决于证词里的时间矛盾。台词量偏大，适合喜欢纯文戏、愿意暂停回看的观众。</p>
+              <div class="tags"><span>对质流</span><span>文戏</span><span>证词矛盾</span></div>
+              <div class="meta"><span>全 12 集 · 已完结</span><b>8.2</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="评书连载">
+            <div class="thumb"><img src="https://picsum.photos/seed/tanhua-pingshu06/400/300" width="400" height="300" loading="lazy" alt="评书卷封面：折扇与惊堂木"><span class="type">评书连载</span></div>
+            <div class="body">
+              <h3>一品探花楼·评书卷</h3>
+              <p class="desc">把单元探案改写成回目体，每回 18 分钟，保留案件骨架、删去支线感情戏，适合通勤时听，第 40 回已解封。</p>
+              <div class="tags"><span>回目体</span><span>听觉叙事</span><span>通勤</span></div>
+              <div class="meta"><span>更新至第 40 回</span><b>9.0</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="宅门谜案">
+            <div class="thumb"><img src="https://picsum.photos/seed/tanhua-yuanqi07/400/300" width="400" height="300" loading="lazy" alt="鸳鸯怨剧集封面：婚书与红烛"><span class="type">宅门谜案</span></div>
+            <div class="body">
+              <h3>鸳鸯怨</h3>
+              <p class="desc">婚书上的指纹成为翻案关键，剧情在两家之间来回切换，前四集节奏偏慢，第五集开始收线，需耐心。</p>
+              <div class="tags"><span>婚书</span><span>指纹</span><span>翻案</span></div>
+              <div class="meta"><span>全 8 集 · 已完结</span><b>7.9</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="江湖奇案">
+            <div class="thumb"><img src="https://picsum.photos/seed/tanhua-yizhan08/400/300" width="400" height="300" loading="lazy" alt="驿站迷踪剧集封面：驿道与马灯"><span class="type">江湖奇案</span></div>
+            <div class="body">
+              <h3>驿站迷踪</h3>
+              <p class="desc">封闭空间推理，八名旅客与一具无名尸，靠驿册登记时间锁死嫌疑人范围，结构清晰，适合入门。</p>
+              <div class="tags"><span>封闭空间</span><span>驿册</span><span>入门友好</span></div>
+              <div class="meta"><span>全 6 集 · 已完结</span><b>8.5</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="女性探官">
+            <div class="thumb"><img src="https://picsum.photos/seed/tanhua-yinxiang09/400/300" width="400" height="300" loading="lazy" alt="银香案剧集封面：香炉与银器"><span class="type">女性探官</span></div>
+            <div class="body">
+              <h3>银香案</h3>
+              <p class="desc">香料配方与银器氧化被用作双重证据，案件背后是香料行的行规之争，专业名词较多，建议开字幕。</p>
+              <div class="tags"><span>香料</span><span>行规</span><span>双证据</span></div>
+              <div class="meta"><span>更新至第 4 集</span><b>8.6</b></div>
+            </div>
+          </article>
+        </div>
+        <p class="empty-tip" id="emptyTip">没有匹配的条目，换一个类型试试。</p>
+        <p class="search-note" id="searchNote"></p>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="panel" id="updates" aria-labelledby="upTitle">
+        <div class="sec-head">
+          <h2 id="upTitle">分集动态与更新进度</h2>
+          <span class="hint">最近 7 天的具体上线与解封记录</span>
+        </div>
+        <ul class="update-list">
+          <li><span class="time">12-03</span><span class="name">墨砚沉冤录<small>第 9 集「砚底残字」上线，端砚铭文出现第二个年号。</small></span><span class="state hot">新上线</span></li>
+          <li><span class="time">12-03</span><span class="name">一品探花楼·评书卷<small>第 40 回「对质」解封，时长 21 分钟。</small></span><span class="state">已解封</span></li>
+          <li><span class="time">12-02</span><span class="name">剑影十三楼<small>第 6 集更新，走货清单被证实少了一页。</small></span><span class="state hot">新上线</span></li>
+          <li><span class="time">12-02</span><span class="name">银香案<small>第 4 集上线，香料行行规首次被完整念出。</small></span><span class="state hot">新上线</span></li>
+          <li><span class="time">12-01</span><span class="name">公堂对质录<small>全 12 集完结，最终案以伪证反噬收束。</small></span><span class="state">已完结</span></li>
+          <li><span class="time">12-01</span><span class="name">青瓷碎案<small>番外篇「残器」上线，补完分家结局。</small></span><span class="state">番外</span></li>
+          <li><span class="time">11-30</span><span class="name">簪花录·夜巡<small>导演剪辑版第 1 集上线，加回验尸段落。</small></span><span class="state">版本更新</span></li>
+          <li><span class="time">11-29</span><span class="name">鸳鸯怨<small>第 5 集重新剪辑，节奏提前两分钟进案。</small></span><span class="state">重剪</span></li>
+          <li><span class="time">11-28</span><span class="name">驿站迷踪<small>全 6 集上线，首周开放免费观看。</small></span><span class="state hot">全集上线</span></li>
+          <li><span class="time">11-27</span><span class="name">墨砚沉冤录<small>第 7—8 集连更，科场舞弊线正式展开。</small></span><span class="state">连更</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="panel" id="cats" aria-labelledby="catTitle">
+        <div class="sec-head">
+          <h2 id="catTitle">按类型找剧</h2>
+          <span class="hint">八个常用检索方向</span>
+        </div>
+        <p class="sec-desc">分类直接对应实际内容类型，点开即可定位到对应条目的筛选结果。</p>
+        <div class="cat-grid">
+          <a class="cat" href="#picks"><b>单元探案</b><span>三集一案，案件独立</span></a>
+          <a class="cat" href="#picks"><b>宅门谜案</b><span>家族内部动机推演</span></a>
+          <a class="cat" href="#picks"><b>女性探官</b><span>仵作、验伤、验毒</span></a>
+          <a class="cat" href="#picks"><b>江湖奇案</b><span>镖局、驿站、地形推理</span></a>
+          <a class="cat" href="#picks"><b>公堂对质</b><span>证词矛盾与文戏</span></a>
+          <a class="cat" href="#picks"><b>物证鉴定</b><span>瓷器、墨砚、织物</span></a>
+          <a class="cat" href="#picks"><b>评书连载</b><span>回目体听觉叙事</span></a>
+          <a class="cat" href="#guide"><b>追更节奏</b><span>更新频率与完结判断</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="panel deep" id="deep" aria-labelledby="deepTitle">
+        <div class="sec-head">
+          <h2 id="deepTitle">深度解析：物证流与对质流怎么分</h2>
+          <span class="hint">两种主流推理结构的具体差异</span>
+        </div>
+        <p>同样打着古风探案的旗号，不同作品给观众的智力负担完全不同。判断一部剧属于哪一路，看它把关键信息藏在“物”上还是藏在“话”上最直接。</p>
+
+        <h3>物证流：线索在器物里</h3>
+        <p>物证流的核心是把破案依据落在可观察的实物上——砚台铭文的刻痕深浅、瓷器釉面的气泡分布、织物染色的先后顺序。《墨砚沉冤录》前三集几乎不靠口供推进，观众可以跟着镜头一起比对。这类作品的好处是公平，线索摆在明面；代价是专业名词密集，第一遍容易漏看。</p>
+        <ul>
+          <li><b>看刻痕：</b>铭文年号若与器型年代冲突，通常是伪造的第一处破绽。</li>
+          <li><b>看釉面：</b>气泡疏密不一致，说明烧制温度或次数有问题，常被用作替换证据。</li>
+          <li><b>看磨损：</b>使用痕迹与所述年代不匹配，是判断“旧物新做”的关键。</li>
+        </ul>
+
+        <h3>对质流：线索在证词里</h3>
+        <p>对质流把胜负放在对话现场。《公堂对质录》每集一场审问，观众要做的不是鉴定，而是记住每个人说过的时间点，找出前后不一致。这类剧集台词量大，适合愿意暂停、回看的观众；一旦走神，很容易错过转折。</p>
+        <div class="compare">
+          <div>
+            <h4>物证流</h4>
+            <p>线索可视化，可回看比对；专业名词多；单集信息密度高但节奏偏慢。</p>
+          </div>
+          <div>
+            <h4>对质流</h4>
+            <p>线索语言化，依赖记忆与逻辑；台词量大；单集节奏快，转折集中。</p>
+          </div>
+        </div>
+
+        <h3>评书改写为什么值得单独听</h3>
+        <p>评书卷并非简单朗读剧本。改写时会保留案件的推理骨架，删去支线感情戏，把视觉线索转成听觉描述，例如用“砚底三道浅痕，深浅不一”替代镜头特写。对已经看过剧集的观众，这是复盘推理链的方式；对没看过的观众，则是一次低成本试听，判断案件结构是否合口味。</p>
+      </section>
+
+      <!-- 6 观剧指南 -->
+      <section class="panel" id="guide" aria-labelledby="guideTitle">
+        <div class="sec-head">
+          <h2 id="guideTitle">观剧指南：从哪一部开始看</h2>
+          <span class="hint">按投入时间与推理偏好选择</span>
+        </div>
+        <p class="sec-desc">不必从热度最高的开始，先确认自己愿意投入的注意力，再选结构。</p>
+        <ol class="steps">
+          <li><b>先判断能投入多少注意力</b><span>通勤、做饭时看，选《驿站迷踪》这类封闭空间短篇；愿意暂停回看，再进《公堂对质录》的对质文戏。</span></li>
+          <li><b>再确认偏好物证还是证词</b><span>喜欢看实物比对、愿意接受专业名词，从《墨砚沉冤录》入手；喜欢听人交锋、记时间线，选对质流。</span></li>
+          <li><b>用评书卷做试听</b><span>不确定是否合口味时，先听《一品探花楼·评书卷》对应回目，18 分钟即可判断案件结构是否吸引人。</span></li>
+          <li><b>比较同类的收线能力</b><span>看前四集是否埋下可回收的伏笔。《青瓷碎案》第五集开始收线，《鸳鸯怨》则偏晚，耐心要求不同。</span></li>
+          <li><b>完结剧优先于连载剧</b><span>时间有限时先看已完结的《簪花录·夜巡》《青瓷碎案》，避免被周更节奏打断推理连贯性。</span></li>
+        </ol>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="panel faq" id="faq" aria-labelledby="faqTitle">
+        <div class="sec-head">
+          <h2 id="faqTitle">常见问题</h2>
+          <span class="hint">围绕具体类型与条目的真实疑问</span>
+        </div>
+
+        <details>
+          <summary>古风探案短剧一般多久更新一集？</summary>
+          <p>短剧形态常见周更两到三集，单元探案类多为一次更完一个案件的三集。《墨砚沉冤录》目前是每周二、四各一集，遇案件收束会连更；《剑影十三楼》为周更单集。连载剧建议先看更新日历再决定是否追更。</p>
+        </details>
+
+        <details>
+          <summary>物证流和对质流有什么区别，第一次看选哪种？</summary>
+          <p>物证流把线索放在器物细节上，可回看比对，代表是《墨砚沉冤录》；对质流把线索放在证词矛盾上，依赖记忆与逻辑，代表是《公堂对质录》。第一次接触建议从物证流入手，画面给出的提示更直观，不容易因漏听台词而断线。</p>
+        </details>
+
+        <details>
+          <summary>第一次接触古风探案，从哪一部开始比较好？</summary>
+          <p>推荐《驿站迷踪》，全 6 集、封闭空间、结构清晰，驿册登记时间直接锁定嫌疑人范围，几乎不需要背景知识。看完若喜欢细节推理，再进《墨砚沉冤录》；若喜欢人物交锋，转《公堂对质录》。</p>
+        </details>
+
+        <details>
+          <summary>评书卷和原剧的剧情一样吗，可以只听不看吗？</summary>
+          <p>评书卷保留案件骨架与关键推理节点，删去支线感情戏，把视觉线索改写成听觉描述。只听不看可以跟上主线推理，但器物细节的画面感会损失一部分，适合通勤试听或看完剧后复盘。</p>
+        </details>
+
+        <details>
+          <summary>女性探官题材和普通探案剧的看点差异在哪？</summary>
+          <p>差异主要在证据类型与职业视角。《簪花录·夜巡》以仵作出身切入，验伤、验毒、验尸段落占比高；《银香案》则围绕香料行行规展开。这类作品更强调专业细节与行业规则，而非单纯的打斗或追逐。</p>
+        </details>
+
+        <details>
+          <summary>一部古风探案剧的推理是否严谨，通常看哪几个维度？</summary>
+          <p>看三点：线索是否提前给出、是否公平；凶手动机是否在前期有铺垫；收线时是否回收了前四集埋下的伏笔。以《青瓷碎案》为例，残器的出现时间点决定了结局是否成立；伏笔回收越早越密，通常结构越扎实。</p>
+        </details>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="panel" id="comments" aria-labelledby="cmtTitle">
+        <div class="sec-head">
+          <h2 id="cmtTitle">楼中评</h2>
+          <span class="hint">来自追更观众的具体反馈</span>
+        </div>
+        <div class="cmt-grid">
+          <div class="cmt"><div class="who"><span class="av">砚</span><b>砚台边的猫</b><i>12-03</i></div><p><span class="ref">《墨砚沉冤录》</span>第 9 集那个砚底残字一出来，我立刻回看了第三集的铭文特写，确实早埋了。</p></div>
+          <div class="cmt"><div class="who"><span class="av">夜</span><b>夜巡小吏</b><i>12-03</i></div><p><span class="ref">《簪花录·夜巡》</span>验毒那段银针失准的解释挺合理，不是硬掰，前面有铺垫。</p></div>
+          <div class="cmt"><div class="who"><span class="av">瓷</span><b>青瓷不碎</b><i>12-02</i></div><p><span class="ref">《青瓷碎案》</span>宅门戏拍得克制，就是前四集太慢，第五集才进正题，差点弃了。</p></div>
+          <div class="cmt"><div class="who"><span class="av">驿</span><b>驿道听书人</b><i>12-02</i></div><p>评书卷第 40 回开车时听完的，删掉感情线之后节奏舒服很多，适合通勤。</p></div>
+          <div class="cmt"><div class="who"><span class="av">堂</span><b>公堂记录员</b><i>12-01</i></div><p><span class="ref">《公堂对质录》</span>台词量真的劝退，但坚持到第八集，时间矛盾那条线收得漂亮。</p></div>
+          <div class="cmt"><div class="who"><span class="av">剑</span><b>剑影迷</b><i>12-01</i></div><p><span class="ref">《剑影十三楼》</span>走货清单少一页这个设计好，可惜动作戏太少，看着有点闷。</p></div>
+          <div class="cmt"><div class="who"><span class="av">香</span><b>香篆</b><i>11-30</i></div><p><span class="ref">《银香案》</span>香料行行规念出来的那段信息量很大，建议开字幕，不然容易跟不上。</p></div>
+          <div class="cmt"><div class="who"><span class="av">鸳</span><b>鸳鸯不怨</b><i>11-30</i></div><p><span class="ref">《鸳鸯怨》</span>重剪之后前两集顺多了，婚书指纹那条线值得单独拉一遍。</p></div>
+          <div class="cmt"><div class="who"><span class="av">站</span><b>站台等更</b><i>11-29</i></div><p><span class="ref">《驿站迷踪》</span>六集一口气看完，封闭空间推理对新手很友好，推荐给第一次看这类剧的朋友。</p></div>
+          <div class="cmt"><div class="who"><span class="av">茶</span><b>茶凉续水</b><i>11-29</i></div><p>整体不错，就是有些剧的单元案质量参差，第三案明显比第一案弱。</p></div>
+          <div class="cmt"><div class="who"><span class="av">墨</span><b>墨痕未干</b><i>11-28</i></div><p><span class="ref">《墨砚沉冤录》</span>科场舞弊线展开之后比单纯鉴砚有意思，希望后面别拖。</p></div>
+          <div class="cmt"><div class="who"><span class="av">灯</span><b>灯下翻卷</b><i>11-28</i></div><p>比较想看物证流的更多作品，对质流台词太多，我看两集就累了。</p></div>
+          <div class="cmt"><div class="who"><span class="av">巡</span><b>巡夜人</b><i>11-27</i></div><p><span class="ref">《簪花录·夜巡》</span>导演剪辑版加回的验尸段落确实关键，原版删掉后动机显得突兀。</p></div>
+          <div class="cmt"><div class="who"><span class="av">册</span><b>驿册残页</b><i>11-27</i></div><p>希望多出一点单元探案，长线主线追起来太累，一案一结更适合我。</p></div>
+          <div class="cmt"><div class="who"><span class="av">评</span><b>评书老听众</b><i>11-26</i></div><p>评书卷的回目命名比原剧集标题讲究，听着有味道，就是更新慢了点。</p></div>
+          <div class="cmt"><div class="who"><span class="av">案</span><b>案头灯</b><i>11-26</i></div><p><span class="ref">《青瓷碎案》</span>番外补完分家结局之后，正片里那个悬着的动机算是说通了。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="panel" id="news" aria-labelledby="newsTitle">
+        <div class="sec-head">
+          <h2 id="newsTitle">相关资讯</h2>
+          <span class="hint">近期条目与类型动态</span>
+        </div>
+        <ul class="news-list">
+          <li>
+            <img src="https://picsum.photos/seed/tanhua-news01/600/400" width="600" height="400" loading="lazy" alt="墨砚沉冤录新档发布会现场">
+            <div><time>2026-12-03</time><h4>《墨砚沉冤录》加更两集，科场舞弊线提前展开</h4><p>制作方宣布本周四、六各加更一集，第 10 集将首次出现完整的科场名录。</p></div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/tanhua-news02/600/400" width="600" height="400" loading="lazy" alt="评书卷录制现场与话筒">
+            <div><time>2026-12-02</time><h4>《一品探花楼·评书卷》第 40 回解封，回目进入对质篇</h4><p>评书卷由此进入“对质篇”，后续六回将集中改编公堂类案件。</p></div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/tanhua-news03/600/400" width="600" height="400" loading="lazy" alt="女性探官题材剧集海报墙">
+            <div><time>2026-11-30</time><h4>女性探官题材年内新增六部，验尸细节成比较焦点</h4><p>《簪花录·夜巡》《银香案》带动同类立项，观众讨论集中在专业细节的准确度。</p></div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/tanhua-news04/600/400" width="600" height="400" loading="lazy" alt="短剧分集时长统计图">
+            <div><time>2026-11-29</time><h4>古风探案短剧单集时长缩短至 15 分钟，单元结构更常见</h4><p>三集一案的排布成为主流，长线主线作品占比下降，追更门槛随之降低。</p></div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/tanhua-news05/600/400" width="600" height="400" loading="lazy" alt="驿站迷踪免费上线页面">
+            <div><time>2026-11-28</time><h4>《驿站迷踪》全 6 集首周免费，封闭空间推理受关注</h4><p>上线首日进入热播前列，评论区集中讨论驿册时间线的严谨度。</p></div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/tanhua-news06/600/400" width="600" height="400" loading="lazy" alt="鸳鸯怨重剪版剪辑台">
+            <div><time>2026-11-27</time><h4>《鸳鸯怨》重剪版上线，前四集节奏提前</h4><p>重剪把婚书指纹线索提前到第二集，制作方称是为回应观众对节奏的反馈。</p></div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="panel" id="related" aria-labelledby="relTitle">
+        <div class="sec-head">
+          <h2 id="relTitle">相关推荐与延伸方向</h2>
+          <span class="hint">比热门更偏方向性的索引</span>
+        </div>
+        <p class="sec-desc">这些是延伸的检索方向，不是当下热播列表，适合按兴趣继续挖。</p>
+        <div class="rec-tags">
+          <a href="#deep">物证鉴定流</a>
+          <a href="#deep">对质文戏</a>
+          <a href="#picks">仵作验尸题材</a>
+          <a href="#picks">封闭空间推理</a>
+          <a href="#picks">宅门群像动机分析</a>
+          <a href="#picks">镖局与驿道案件</a>
+          <a href="#updates">评书回目更新</a>
+          <a href="#guide">完结剧优先清单</a>
+        </div>
+      </section>
+
+      <!-- 11 时间线 -->
+      <section class="panel" id="timeline" aria-labelledby="tlTitle">
+        <div class="sec-head">
+          <h2 id="tlTitle">探花楼档案时间线</h2>
+          <span class="hint">近一年条目上线与规则调整</span>
+        </div>
+        <ul class="timeline">
+          <li><time>2026-12</time><b>《墨砚沉冤录》进入科场篇</b><span>第 9 集起主线由鉴砚转向科场舞弊，评书卷同步改编。</span></li>
+          <li><time>2026-11</time><b>《驿站迷踪》全集上线</b><span>封闭空间推理成为入门推荐首选，首周免费观看。</span></li>
+          <li><time>2026-10</time><b>评书卷开更</b><span>以回目体改写已完结剧集，每回 18—21 分钟，保留推理骨架。</span></li>
+          <li><time>2026-09</time><b>女性探官题材集中立项</b><span>《簪花录·夜巡》《银香案》带动同类项目，验尸细节成比较焦点。</span></li>
+          <li><time>2026-07</time><b>分集时长标准调整</b><span>单元探案类普遍压至 15 分钟上下，三集一案成为常见排布。</span></li>
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- 右辅助栏 -->
+    <aside class="rail rail-right" aria-label="辅助信息">
+      <div class="rail-box">
+        <h3>热榜 · 本周</h3>
+        <ul class="rank-list">
+          <li><span class="no">1</span><span class="t">墨砚沉冤录<small class="live-dot-wrap"><span class="live-dot"></span>第 9 集新上线</small></span></li>
+          <li><span class="no">2</span><span class="t">簪花录·夜巡<small>导演剪辑版回归</small></span></li>
+          <li><span class="no">3</span><span class="t">一品探花楼·评书卷<small>第 40 回解封</small></span></li>
+          <li><span class="no">4</span><span class="t">剑影十三楼<small>走货清单成焦点</small></span></li>
+          <li><span class="no">5</span><span class="t">银香案<small>行规段落被热议</small></span></li>
+          <li><span class="no">6</span><span class="t">驿站迷踪<small>入门推荐度上升</small></span></li>
+        </ul>
+      </div>
+      <div class="rail-box">
+        <h3>可信度分层</h3>
+        <ul class="rank-list">
+          <li><span class="no">甲</span><span class="t">已完结且推理链完整<small>青瓷碎案 · 驿站迷踪</small></span></li>
+          <li><span class="no">乙</span><span class="t">连载中，主线已展开<small>墨砚沉冤录 · 剑影十三楼</small></span></li>
+          <li><span class="no">丙</span><span class="t">改编或重剪版本<small>鸳鸯怨重剪 · 簪花录剪辑版</small></span></li>
+        </ul>
+      </div>
+      <div class="rail-box">
+        <h3>本周数字</h3>
+        <ul class="rank-list">
+          <li><span class="no">新</span><span class="t">新增条目 12 条<small>含 3 部评书回目</small></span></li>
+          <li><span class="no">更</span><span class="t">分集更新 21 条<small>连载剧占 14 条</small></span></li>
+          <li><span class="no">评</span><span class="t">观众评论 386 条<small>集中在物证流</small></span></li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 3 42 12v13c0 10-7.6 17.4-18 20C13.6 42.4 6 35 6 25V12Z" fill="#7a1f2b"/>
+            <path d="M16 22h16M24 15v16" stroke="#f4e6c4" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="24" cy="22" r="8.2" fill="none" stroke="#e6cf9a" stroke-width="1.1"/>
+          </svg>
+          <span class="brand-text">
+            <span class="cn">一品探花楼</span>
+            <span class="en">TANHUA TOWER</span>
+          </span>
+        </div>
+        <p>一案一楼，一卷一评。收录古风探案剧的分集脉络、单元案件结构与评书回目进度，供悬疑短剧观众按类型与节奏挑选。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <a href="#picks">单元探案</a>
+        <a href="#picks">宅门谜案</a>
+        <a href="#picks">女性探官</a>
+        <a href="#picks">江湖奇案</a>
+      </div>
+      <div class="foot-col">
+        <h4>阅读入口</h4>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观剧指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#timeline">档案时间线</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#comments">楼中评</a>
+        <a href="#news">相关资讯</a>
+        <a href="#related">相关推荐</a>
+        <a href="#updates">分集动态</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>条目名称、评分、更新与评论均为示例内容，仅用于展示页面结构；版权归原作品方所有。</span>
+      <span>© 2026 一品探花楼 · 内容档案站</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 移动端菜单 */
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  if(btn && nav){
+    btn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && nav.classList.contains('open')){
+        nav.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 类型筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(type){
+    var shown = 0;
+    cards.forEach(function(c){
+      var ok = (type === 'all') || (c.getAttribute('data-type') === type);
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(emptyTip) emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+      var note = document.getElementById('searchNote');
+      if(note){ note.classList.remove('on'); note.textContent=''; }
+      cards.forEach(function(c){ c.style.display=''; });
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 本地查找 */
+  var input = document.getElementById('q');
+  var qBtn = document.getElementById('qBtn');
+  var note = document.getElementById('searchNote');
+
+  function doSearch(){
+    var kw = (input.value || '').trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){ c.style.display=''; });
+      if(emptyTip) emptyTip.style.display='none';
+      if(note){ note.classList.remove('on'); note.textContent=''; }
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      var allChip = document.querySelector('.chip[data-filter="all"]');
+      if(allChip) allChip.setAttribute('aria-pressed','true');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var ok = text.indexOf(kw) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(emptyTip) emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    if(note){
+      note.classList.add('on');
+      note.textContent = shown === 0
+        ? '未找到与“' + input.value.trim() + '”相关的剧集条目，可试试“砚”“验毒”“驿站”等关键词。'
+        : '找到 ' + shown + ' 个与“' + input.value.trim() + '”相关的条目。';
+    }
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+  }
+
+  if(qBtn) qBtn.addEventListener('click', doSearch);
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    input.addEventListener('input', function(){
+      if(!input.value.trim()) doSearch();
+    });
+  }
+})();
+</script>
+</body>
+  </html>
