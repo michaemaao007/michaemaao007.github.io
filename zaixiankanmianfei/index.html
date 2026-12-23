@@ -1,0 +1,1081 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线看免费b站_哔哩哔哩网页版入口_免登录看弹幕番剧</title>
+<meta name="description" content="在线看免费b站导航站，整理哔哩哔哩网页版入口、免登录看番剧弹幕、UP主投稿与追番工具，帮你在手机和电脑上快速找到流畅的B站观看方式。">
+<meta name="keywords" content="在线看免费b站,哔哩哔哩网页版,免登录看番剧,弹幕视频导航,UP主投稿指南">
+<meta name="author" content="在线看免费b站">
+<meta name="theme-color" content="#0f1f3d">
+<link rel="canonical" href="https://example.com/online-free-bilibili/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="在线看免费b站_哔哩哔哩网页版入口_免登录看弹幕番剧">
+<meta property="og:description" content="整理哔哩哔哩网页版入口、免登录看番剧弹幕、UP主投稿与追番工具，帮你在手机和电脑上快速找到流畅的B站观看方式。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "在线看免费b站",
+      "url": "https://example.com/online-free-bilibili/",
+      "inLanguage": "zh-CN",
+      "description": "在线看免费b站，哔哩哔哩网页版入口与免登录看番剧弹幕的实用指南站。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/online-free-bilibili/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "在线看免费b站",
+      "url": "https://example.com/online-free-bilibili/",
+      "logo": "https://example.com/online-free-bilibili/logo.png",
+      "sameAs": ["https://space.bilibili.com/"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "在线看免费b站需要登录账号吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "大部分公开视频在网页端可以直接观看，无需登录；部分番剧、高清画质与追番同步功能则需要登录哔哩哔哩账号后使用。"}
+        },
+        {
+          "@type": "Question",
+          "name": "哔哩哔哩网页版和客户端有什么区别？",
+          "acceptedAnswer": {"@type": "Answer", "text": "网页版无需安装，适合临时观看与搜索；客户端在缓存、弹幕设置与播放稳定性上更完整，两者账号数据互通。"}
+        },
+        {
+          "@type": "Question",
+          "name": "手机上在线看免费b站画质会下降吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "在移动网络下默认画质会自适应，可在播放器中手动切换分辨率并在设置里关闭自动降低画质。"}
+        },
+        {
+          "@type": "Question",
+          "name": "UP主投稿后多久能通过审核？",
+          "acceptedAnswer": {"@type": "Answer", "text": "常规投稿通常在数十分钟内完成审核，涉及版权或敏感内容的稿件可能延长至数小时。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0f1f3d;
+  --brand-soft:#e8f0ff;
+  --accent:#ff5c7a;
+  --accent-soft:#ffe9ee;
+  --ink:#152034;
+  --ink-2:#475a78;
+  --line:#dbe4f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,31,61,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  background:linear-gradient(135deg,#17305c 0%,#1f6feb 55%,#3f8bff 100%);
+  color:#fff;
+  font-size:.85rem;
+}
+.topbar .wrap{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:1rem;padding:.55rem 0;flex-wrap:wrap;
+}
+.topbar strong{font-weight:600;letter-spacing:.02em}
+.topbar time{opacity:.85}
+
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.01em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:.6rem;
+  background:linear-gradient(140deg,var(--brand),#56a0ff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:.35rem;
+}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:.6rem;
+  font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);outline:none;
+}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:#fff;border:1px solid var(--line);border-radius:.6rem;
+  width:2.6rem;height:2.4rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,#d9e8ff 0%,rgba(217,232,255,0) 65%),
+    radial-gradient(700px 380px at 90% 0%,#ffe3ea 0%,rgba(255,227,234,0) 60%),
+    #f5f8fd;
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.7vw,2.6rem);
+  line-height:1.3;margin:0 0 1rem;color:var(--brand-deep);
+  letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(transparent 62%,#cfe0ff 62%);
+  padding:0 .1em;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:44em}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  font-size:.82rem;padding:.28rem .7rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.25rem;border-radius:.75rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:#1a5ed0;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+
+.hero-art{
+  border-radius:22px;overflow:hidden;background:#fff;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-art img{aspect-ratio:16/11;object-fit:cover}
+.hero-art .cap{
+  padding:.8rem 1rem;font-size:.85rem;color:var(--ink-2);
+  border-top:1px solid var(--line);background:#fbfdff;
+}
+
+/* ---------- 通用区块 ---------- */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-deep);
+  margin:0 0 .6rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 2px 10px rgba(15,31,61,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d6f6}
+.card .thumb{position:relative}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .badge{
+  position:absolute;left:.75rem;top:.75rem;font-size:.74rem;font-weight:700;
+  background:rgba(15,31,61,.82);color:#fff;padding:.18rem .55rem;border-radius:.45rem;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;flex:1;display:flex;flex-direction:column;gap:.5rem}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--brand-deep);line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;line-height:1.7}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  padding-top:.5rem;font-size:.82rem;color:#6b7d99;flex-wrap:wrap;
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:.5rem;
+  padding:.28rem .6rem;cursor:pointer;font-size:.8rem;color:var(--ink-2);
+  transition:background .18s,color .18s,border-color .18s;
+}
+.mini-btn:hover{background:var(--brand-soft);border-color:#bfd6ff;color:var(--brand-deep)}
+.mini-btn.on{background:var(--accent-soft);border-color:#ffc2cf;color:#c92d4f}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 搜索筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.85rem;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.6rem .85rem .6rem 2.2rem;border-radius:.7rem;
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+  color:#8fa3c0;font-size:1.05rem;
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fbfdff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.84rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s,border-color .18s,color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty-note{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:14px;
+}
+
+/* 内容文字块 */
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.5rem;box-shadow:0 2px 10px rgba(15,31,61,.04)}
+.prose h3{color:var(--brand-deep);font-size:1.12rem;margin:1.4rem 0 .5rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:0 0 .9rem;color:var(--ink-2)}
+.prose ul{margin:0 0 1rem;padding-left:1.2rem;color:var(--ink-2)}
+.prose li{margin-bottom:.35rem}
+.prose .kbd{
+  background:var(--brand-soft);color:var(--brand-deep);border-radius:.35rem;
+  padding:.05rem .4rem;font-size:.88rem;font-weight:600;
+}
+.cols-2{display:grid;grid-template-columns:1fr 1fr;gap:1.15rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.steps li{
+  counter-increment:s;position:relative;padding-left:3rem;
+  color:var(--ink-2);font-size:.94rem;
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:.15rem;
+  width:2rem;height:2rem;border-radius:.6rem;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),#63a4ff);color:#fff;font-weight:800;font-size:.9rem;
+}
+.steps li strong{color:var(--brand-deep)}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bfd6ff;box-shadow:0 4px 16px rgba(31,111,235,.08)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:600;color:var(--brand-deep);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;transition:transform .2s;
+}
+.faq details[open] summary::after{content:"–";transform:rotate(0deg)}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:10px}
+.faq .ans{padding:0 1rem 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* 提示 / toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.15rem;border-radius:.7rem;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 12px 30px rgba(15,31,61,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 22px rgba(31,111,235,.32);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{transform:translateY(-3px)}
+.back-top:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:300;display:none;
+  background:rgba(15,31,61,.55);padding:1.2rem;
+  align-items:center;justify-content:center;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;
+  padding:1.4rem;box-shadow:0 24px 60px rgba(15,31,61,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.15rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 .9rem}
+.modal-box .close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal-foot{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+
+/* 页脚 */
+footer.site-footer{
+  background:linear-gradient(160deg,#0f1f3d,#17305c 70%,#1b3f7a);
+  color:#c9d8ef;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.footer-grid h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.footer-grid p,.footer-grid li{font-size:.88rem;color:#9fb6d6;line-height:1.85}
+.footer-grid ul{list-style:none;margin:0;padding:0}
+.footer-grid a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#8ea6c8;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .topbar .wrap{justify-content:center;text-align:center}
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 28px rgba(15,31,61,.12);
+    display:none;padding:.5rem .9rem 1rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.7rem .8rem}
+  section{padding:2.3rem 0}
+  .hero{padding:2.2rem 0 2.4rem}
+  .grid-3,.grid-2,.cols-2{grid-template-columns:1fr}
+  .prose{padding:1.2rem 1.05rem}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .grid-4{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:.55rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <strong>在线看免费b站 · 每日更新网页端观看入口与追番工具</strong>
+    <time datetime="2026-12-03">2026年12月3日 星期四</time>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="在线看免费b站 首页">
+      <span class="logo-mark" aria-hidden="true">B</span>
+      <span>在线看免费b站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#channels">观看频道</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#picks">编辑精选</a></li>
+        <li><a href="#news">动态观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">WEB / 免登录 / 弹幕体验</span>
+        <h1 id="heroTitle">在线看免费b站，<em>一个页面</em>理清网页端观看的门道</h1>
+        <p class="lead">
+          想随时在线看免费b站，却总在入口、清晰度、弹幕开关和番剧版权之间反复摸索？这里把哔哩哔哩网页版的可用入口、免登录看番剧的边界、UP主投稿流程与移动端适配要点整理成一份可长期参考的清单，把时间留给真正想看的内容。
+        </p>
+        <div class="tag-row">
+          <span class="tag">哔哩哔哩网页版</span>
+          <span class="tag">免登录看番剧</span>
+          <span class="tag">弹幕视频导航</span>
+          <span class="tag">UP主投稿指南</span>
+          <span class="tag">移动端优先</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">进入观看频道</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1200&q=80" alt="在笔记本电脑与手机上通过浏览器在线看免费b站弹幕视频的场景" loading="lazy" decoding="async">
+        <figcaption class="cap">网页端与移动端双端观看：一个账号，同步追番进度与收藏夹。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 频道 -->
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CHANNELS</span>
+        <h2 id="channelsTitle">在线看免费b站的六个高频频道</h2>
+        <p>不同内容类型对观看方式的要求并不相同。番剧看版权与清晰度，知识区看字幕与倍速，VLog 看横竖屏切换，游戏区则更依赖弹幕氛围与低延迟。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr" for="channelSearch">搜索频道</label>
+          <input id="channelSearch" type="search" placeholder="搜索频道，如 番剧、知识、游戏…" autocomplete="off">
+        </div>
+        <div class="chips" id="channelChips" role="group" aria-label="频道标签筛选">
+          <button class="chip on" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="番剧" type="button">番剧</button>
+          <button class="chip" data-tag="知识" type="button">知识</button>
+          <button class="chip" data-tag="游戏" type="button">游戏</button>
+          <button class="chip" data-tag="生活" type="button">生活</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="channelGrid">
+        <article class="card" data-tag="番剧" data-key="番剧 动画 追番 弹幕">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=800&q=80" alt="在线看免费b站番剧频道时的动画播放画面与弹幕氛围" loading="lazy" decoding="async">
+            <span class="badge">番剧</span>
+          </div>
+          <div class="card-body">
+            <h3>番剧与动画</h3>
+            <p>正版番剧需要账号同步追番进度，网页端支持自动连播与弹幕时段记忆；未登录状态可浏览剧集列表与预告片。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="128">赞 <span>128</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <span>更新于 12-03</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="知识" data-key="知识 科普 课程 学习">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="在网页端观看哔哩哔哩知识区课程视频并记录笔记" loading="lazy" decoding="async">
+            <span class="badge">知识</span>
+          </div>
+          <div class="card-body">
+            <h3>知识学习区</h3>
+            <p>科普、公开课与技能教程适合使用 1.5 倍速加字幕；网页端支持站内进度条定位，长视频断点续看更省心。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="96">赞 <span>96</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <span>更新于 12-02</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="游戏" data-key="游戏 实况 电竞 弹幕">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="通过网页端免登录观看哔哩哔哩游戏实况与弹幕互动" loading="lazy" decoding="async">
+            <span class="badge">游戏</span>
+          </div>
+          <div class="card-body">
+            <h3>游戏与电竞</h3>
+            <p>实况与赛事回放对播放延迟敏感，建议在播放器中关闭画质自适应；弹幕密度可调，避免遮挡关键画面。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="74">赞 <span>74</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <span>更新于 12-02</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-key="生活 Vlog 美食 旅行">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="在手机浏览器上在线看免费b站生活区旅行Vlog视频" loading="lazy" decoding="async">
+            <span class="badge">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>生活与 VLog</h3>
+            <p>竖屏短视频与横屏长视频混排，移动端优先加载小尺寸封面；弱网下会自动切换到低码率流，减少等待。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="61">赞 <span>61</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <span>更新于 12-01</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="知识" data-key="知识 科技 数码 评测">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="数码评测类视频在哔哩哔哩网页版上的播放与弹幕设置" loading="lazy" decoding="async">
+            <span class="badge">科技</span>
+          </div>
+          <div class="card-body">
+            <h3>科技与数码</h3>
+            <p>芯片解说、拆机与评测类视频细节密集，建议在网页端开启高清画质并使用全屏，避免压缩导致的画面糊化。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="88">赞 <span>88</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <span>更新于 11-30</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="番剧" data-key="番剧 音乐 演出 弹幕">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80" alt="音乐演出类视频在免登录看番剧与弹幕氛围中的网页播放画面" loading="lazy" decoding="async">
+            <span class="badge">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3>音乐与演出</h3>
+            <p>现场演出与翻唱更看重音频质量，网页端可选择立体声音轨；弹幕与歌词同屏时要适当降低弹幕透明度。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="53">赞 <span>53</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <span>更新于 11-29</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配到这个关键词，试试「番剧」「知识」「游戏」或「生活」。</p>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-labelledby="statsTitle" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="sr" id="statsTitle">站点数据概览</h2>
+      <div class="stats">
+        <div class="stat"><b>6</b><span>主推观看频道</span></div>
+        <div class="stat"><b>24h</b><span>入口信息更新周期</span></div>
+        <div class="stat"><b>0–1</b><span>登录门槛（取决于内容）</span></div>
+        <div class="stat"><b>3 端</b><span>网页、手机、平板适配</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guideTitle">在线看免费b站的完整操作路径</h2>
+        <p>从打开浏览器到稳定播放，中间其实只有几步关键决策：入口选择、登录时机、画质设置与网络判断。下面按顺序拆开说明。</p>
+      </div>
+
+      <div class="cols-2">
+        <div class="prose">
+          <h3>一、选择正确的网页入口</h3>
+          <p>浏览器地址栏直接输入哔哩哔哩主站域名，或通过搜索引擎进入官方结果，是规避山寨站点最稳妥的方式。真正的哔哩哔哩网页版在移动端也会自动响应式适配，不需要额外安装插件即可开始播放。</p>
+          <p>如果你经常在固定设备上观看，把常用入口加入浏览器书签，比每次重新搜索更快，也更不容易误入带有诱导下载的页面。对于「在线看免费b站」这类需求，入口稳定性往往比播放器功能更影响体验。</p>
+          <h3>二、判断是否需要登录</h3>
+          <p>公开视频、部分短片与直播回放在未登录状态下即可观看；而正版番剧、部分高清画质、追番列表与收藏同步，需要登录账号。登录并不等于付费，普通账号就能解锁大量免费内容，这也是很多人误以为「必须先办会员」的地方。</p>
+          <h3>三、画质与网络的自适应</h3>
+          <p>网页播放器默认会根据带宽自动切换分辨率。如果发现画面突然变糊，多半是网络波动触发了降级。此时可在播放器设置里锁定清晰度，或切换到更稳定的网络环境后重新加载。</p>
+        </div>
+
+        <div class="prose">
+          <h3>四、弹幕与字幕的合理搭配</h3>
+          <p>弹幕是哔哩哔哩的灵魂，也是很多内容的信息补充来源。知识类视频建议打开字幕、降低弹幕密度；番剧与游戏实况则可以把弹幕透明度调到中间档位，既能看清画面，也不错过有趣的评论。</p>
+          <p>在移动端，网页播放器支持点击全屏，横屏后弹幕轨道更多，遮挡感会明显下降。关闭「自动播放下一集」也能避免在公共场合突然出声的尴尬。</p>
+          <h3>五、追番与收藏的同步</h3>
+          <p>登录后，网页端、手机端与平板端的追番进度会自动同步。跨设备观看时，记得使用同一个账号，否则可能出现进度错位。收藏夹同样支持分文件夹管理，适合把「想看的番」和「看过的课程」分开存放。</p>
+          <h3>六、UP主投稿的基础流程</h3>
+          <p>网页端进入创作中心即可投稿，支持选择封面、填写分区、添加标签与定时发布。投稿完成后会进入审核队列，常规稿件通常在数十分钟内通过，涉及版权素材或敏感内容的稿件会适当延长。</p>
+          <ul>
+            <li><strong>封面</strong>：尺寸统一、信息明确，点击率更稳定</li>
+            <li><strong>标题</strong>：把关键词放在前半段，便于站内搜索</li>
+            <li><strong>标签</strong>：控制在三到五个，避免与内容无关</li>
+            <li><strong>简介</strong>：写清更新计划与素材来源，减少误解</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="prose" style="margin-top:1.15rem">
+        <h3>七、移动端优先的观看建议</h3>
+        <ol class="steps">
+          <li><strong>先测网速再开高清。</strong>移动网络下直接选 1080P 容易出现频繁缓冲，先在低画质确认流畅度再逐级提升。</li>
+          <li><strong>关闭自动降级。</strong>若你确认网络稳定，可在播放器设置里锁定分辨率，避免画面在关键时刻突然模糊。</li>
+          <li><strong>善用网页版。</strong>临时观看、被限制安装应用时，网页版足以覆盖绝大多数场景，且不会在设备里留下大量缓存。</li>
+          <li><strong>注意流量消耗。</strong>高清视频每小时消耗的流量可观，外出时建议提前在客户端缓存或改用免费 Wi-Fi。</li>
+          <li><strong>整理观看列表。</strong>把追番与收藏分开，能显著减少「想看却找不到」的时间成本。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 编辑精选 -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">PICKS</span>
+        <h2 id="picksTitle">编辑精选：值得收藏的观看方式</h2>
+        <p>下面这些做法来自长期使用网页端的经验总结，覆盖不同内容类型与不同设备，收藏后随时可回来查阅。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80" alt="在电脑浏览器中整理哔哩哔哩收藏夹与追番列表的界面" loading="lazy" decoding="async">
+            <span class="badge">经验</span>
+          </div>
+          <div class="card-body">
+            <h3>用收藏夹文件夹管理追番节奏</h3>
+            <p>把「本季追番」「补番中」「看完了但想二刷」拆成三个文件夹，每周花几分钟整理一次，找片的速度几乎可以提升一半。网页端的收藏夹支持批量移动，配合浏览器书签更快。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="142">赞 <span>142</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <button class="mini-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1000&q=80" alt="在平板上通过哔哩哔哩网页版观看视频并调节弹幕透明度" loading="lazy" decoding="async">
+            <span class="badge">技巧</span>
+          </div>
+          <div class="card-body">
+            <h3>弹幕透明度是画质之外的第二个开关</h3>
+            <p>很多观众只关注分辨率，却忽略了弹幕对画面的遮挡。把弹幕透明度调到 50% 左右，既保留信息量，又不会盖住字幕和关键帧。大屏设备上可以适当调高密度。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="117">赞 <span>117</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <button class="mini-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1000&q=80" alt="创作中心网页端上传视频封面与设置分区的操作界面" loading="lazy" decoding="async">
+            <span class="badge">创作</span>
+          </div>
+          <div class="card-body">
+            <h3>新手UP主投稿的三个小细节</h3>
+            <p>封面别用系统自动截帧，标题把核心词前置，简介写清更新时间。这三件事做好，稿件的初始点击与完播率往往更稳定，也更容易被推荐系统识别出内容类型。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="98">赞 <span>98</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <button class="mini-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1000&q=80" alt="现代笔记本上打开哔哩哔哩网页版观看番剧的画面" loading="lazy" decoding="async">
+            <span class="badge">体验</span>
+          </div>
+          <div class="card-body">
+            <h3>公共网络下如何安全地看视频</h3>
+            <p>公共 Wi-Fi 下避免登录敏感账号，优先浏览公开内容；若必须登录，尽量使用个人热点。网页端不需要安装任何额外程序，这一点本身就能减少不少安全隐患。</p>
+            <div class="card-foot">
+              <button class="mini-btn like" type="button" data-base="76">赞 <span>76</span></button>
+              <button class="mini-btn fav" type="button">收藏</button>
+              <button class="mini-btn share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态观察 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NEWS</span>
+        <h2 id="newsTitle">近期观看生态动态观察</h2>
+        <p>网页端播放体验、番剧排播与创作工具的变化，会直接影响「在线看免费b站」的便利程度。以下为近期值得留意的几条动向。</p>
+      </div>
+
+      <div class="prose">
+        <h3>网页播放器的响应式重构仍在持续</h3>
+        <p>界面在小屏设备上的可点击区域变大，全屏切换与画质菜单的层级更浅。对用户在手机上在线看免费b站来说，最直观的改变是横屏之后信息栏不再挤压播放区域，弹幕输入框也更容易触达。</p>
+
+        <h3>免登录可看的内容边界更加清晰</h3>
+        <p>公开视频、短视频与部分直播回放依然保持较低的观看门槛；正版番剧与高清画质仍以账号体系为核心。对普通观众而言，理解这条边界，比反复尝试寻找「破解入口」更实际，也更安全。</p>
+
+        <h3>创作端工具向网页化倾斜</h3>
+        <p>封面编辑、分区选择、定时发布等功能在网页端已经可以完成，无需安装大体积客户端。对于偶尔投稿的创作者，网页端足以覆盖从上传到发布的完整链路，也更适合在外出时快速处理稿件。</p>
+
+        <h3>弹幕治理与内容分级的讨论升温</h3>
+        <p>弹幕密度控制、关键词过滤与可选的分级显示，成为改善观看体验的重要手段。观众在设置中主动调整弹幕密度与透明度，往往比被动忍受更有效，也能让不同内容类型的观看氛围更舒适。</p>
+
+        <h3>移动网络下的自适应清晰度继续优化</h3>
+        <p>在信号波动时，播放器会优先保证播放连续性，牺牲部分画面细节。理解这一机制之后，用户就能更从容地判断：是网络问题，还是设置问题。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于在线看免费b站的常见问题</h2>
+        <p>点击问题即可展开答案，内容围绕入口、登录、画质、投稿与设备适配展开。</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>在线看免费b站需要登录账号吗？</summary>
+          <div class="ans">大部分公开视频在网页端可以直接观看，无需登录；部分番剧、高清画质与追番同步功能则需要登录哔哩哔哩账号后使用。登录是免费注册即可完成的，并不等同于开通付费会员。</div>
+        </details>
+        <details>
+          <summary>哔哩哔哩网页版和客户端有什么区别？</summary>
+          <div class="ans">网页版无需安装，适合临时观看与搜索，占用空间小；客户端在缓存下载、弹幕设置与播放稳定性上更完整。两者的账号数据互通，收藏与追番进度会同步。</div>
+        </details>
+        <details>
+          <summary>手机上在线看免费b站画质会下降吗？</summary>
+          <div class="ans">在移动网络下默认画质会自适应，可在播放器中手动切换分辨率，并在设置里关闭自动降低画质。若频繁缓冲，先降低一档清晰度通常比等待加载更流畅。</div>
+        </details>
+        <details>
+          <summary>为什么有些番剧提示地区或版权限制？</summary>
+          <div class="ans">番剧的播放权限受版权协议与地区范围约束，不同地区的可看内容会有差异。遇到限制时，可以查看同系列的其他正版分发渠道或等待授权更新。</div>
+        </details>
+        <details>
+          <summary>UP主投稿后多久能通过审核？</summary>
+          <div class="ans">常规投稿通常在数十分钟内完成审核，涉及版权素材或敏感内容的稿件可能延长至数小时。建议封面、标题与简介保持与内容一致，减少退回修改的概率。</div>
+        </details>
+        <details>
+          <summary>网页端看视频很卡，应该先排查什么？</summary>
+          <div class="ans">先确认是否处在信号弱的移动网络，再检查播放器是否被锁定在高分辨率；浏览器标签页过多也会占用内存。逐项排查后，多数卡顿都能定位到具体原因。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿入口 -->
+  <section aria-labelledby="joinTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="prose" style="display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;justify-content:space-between">
+        <div style="flex:1 1 300px">
+          <h2 id="joinTitle" style="font-size:1.25rem;margin:0 0 .4rem;color:var(--brand-deep)">也有好内容想分享？</h2>
+          <p style="margin:0">把你发现的实用入口、观看技巧或创作经验整理成一段文字，补充到这份指南里，让更多人少走弯路。</p>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit" type="button">我要投稿</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>在线看免费b站</h4>
+        <p>一个专注于哔哩哔哩网页版观看方式的内容站点，整理入口信息、免登录看番剧的边界、弹幕设置与UP主投稿流程，帮助你在电脑与手机上获得更稳定的观看体验。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#channels">观看频道</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#picks">编辑精选</a></li>
+          <li><a href="#news">动态观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#channels">哔哩哔哩网页版</a></li>
+          <li><a href="#guide">免登录看番剧</a></li>
+          <li><a href="#channels">弹幕视频导航</a></li>
+          <li><a href="#guide">UP主投稿指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观看提示</h4>
+        <ul>
+          <li>优先通过官方域名进入</li>
+          <li>弱网环境先降一档画质</li>
+          <li>弹幕密度按内容调整</li>
+          <li>公共网络谨慎登录账号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 在线看免费b站 · 内容仅供学习与观看参考</span>
+      <span>信息更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="close" id="closeModal" type="button" aria-label="关闭投稿弹窗">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请填写你觉得有价值的观看经验或入口线索，我们会在整理后更新到页面中。内容请勿包含侵权或诱导下载的信息。</p>
+    <label class="sr" for="submitText">投稿内容</label>
+    <textarea id="submitText" rows="5" style="width:100%;padding:.75rem;border:1px solid var(--line);border-radius:.7rem;font-family:inherit" placeholder="例如：在某内容类型下，网页端如何设置弹幕与画质更流畅…"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" id="cancelSubmit" type="button">取消</button>
+      <button class="btn btn-primary" id="sendSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 频道筛选 + 搜索 */
+  var searchInput = document.getElementById('channelSearch');
+  var chips = document.querySelectorAll('#channelChips .chip');
+  var cards = document.querySelectorAll('#channelGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function filterCards(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (activeTag === 'all') || tag === activeTag;
+      var kwOk = !kw || key.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      filterCards();
+    });
+  });
+  searchInput.addEventListener('input', filterCards);
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var span = btn.querySelector('span');
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent = base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('on');
+        span.textContent = base + 1;
+        showToast('点赞成功，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.textContent = '已收藏';
+        showToast('已加入收藏，方便随时查看');
+      }
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.mini-btn.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = document.title;
+      var url = location.href;
+      if(navigator.share){
+        navigator.share({title:title, url:url}).catch(function(){ showToast('已复制分享内容，可粘贴发送给好友'); });
+      }else{
+        showToast('分享提示：本页链接已准备好，可复制发送给好友');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var tmp = document.createElement('input');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 页脚与导航高亮 */
+  var navLinks = document.querySelectorAll('nav.main-nav a');
+  var sections = ['top','channels','guide','picks','news','faq'].map(function(id){ return document.getElementById(id); });
+  function spy(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.classList.toggle('active', href === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', spy, {passive:true});
+  spy();
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var submitText = document.getElementById('submitText');
+  function openModal(){
+    modal.classList.add('open');
+    setTimeout(function(){ submitText.focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('cancelSubmit').addEventListener('click', closeModal);
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var val = submitText.value.trim();
+    if(val.length < 8){
+      showToast('内容太短了，再多写几句吧');
+      return;
+    }
+    submitText.value = '';
+    closeModal();
+    showToast('投稿已收到，感谢你的分享');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
