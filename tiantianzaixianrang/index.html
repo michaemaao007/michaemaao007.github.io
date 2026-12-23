@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天天在线_随时随地畅享在线服务_全天候稳定可靠的在线平台</title>
+<meta name="description" content="天天在线是全天候稳定可靠的在线服务平台，提供随时随地畅享的在线服务、云端体验与多重安全防护，助你高效连接每一天。">
+<meta name="keywords" content="天天在线,在线服务,全天候在线,在线平台,云端体验,安全防护">
+<meta name="author" content="天天在线">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="天天在线_随时随地畅享在线服务_全天候稳定可靠的在线平台">
+<meta property="og:description" content="天天在线提供全天候稳定可靠的在线服务，随时随地畅享云端体验与多重安全防护。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.tiantianzaixian.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天天在线",
+  "url": "https://www.tiantianzaixian.example/",
+  "description": "天天在线是全天候稳定可靠的在线服务平台。",
+  "areaServed": "中国",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天天在线",
+  "url": "https://www.tiantianzaixian.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#124a9b;
+  --brand-soft:#e7f0fe;
+  --accent:#f39c3c;
+  --ink:#16202e;
+  --muted:#5b6a80;
+  --line:#d9e3f1;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,74,155,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:none}
+button{font:inherit;cursor:pointer}
+.container{width:92%;max-width:1180px;margin:0 auto}
+section{padding:clamp(2.4rem,5vw,4.6rem) 0}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+.lead{font-size:clamp(1rem,1.9vw,1.12rem);color:var(--muted)}
+.section-head{max-width:820px;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:999px;padding:.28rem .85rem;margin-bottom:.8rem;
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-deep);letter-spacing:.04em}
+.logo .dot{
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:.85rem;
+  background:linear-gradient(140deg,var(--brand),#4ea1ff);box-shadow:0 4px 12px rgba(31,111,235,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--brand-deep);font-weight:600;
+}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .78rem;border-radius:9px;color:var(--ink);font-size:.95rem;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;border:1px solid transparent;padding:.62rem 1.25rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 12%,rgba(78,161,255,.28),transparent 42%),
+    radial-gradient(circle at 8% 80%,rgba(243,156,60,.16),transparent 45%),
+    linear-gradient(160deg,#eef5ff 0%,#f9fbff 60%,#eef4ff 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{margin-bottom:.5em}
+.hero h1 span{color:var(--brand)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-meta div{min-width:110px}
+.hero-meta strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-meta span{font-size:.85rem;color:var(--muted)}
+.hero-visual{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.stats div{text-align:center}
+.stats strong{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand)}
+.stats span{font-size:.88rem;color:var(--muted)}
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.4rem;
+  box-shadow:0 3px 12px rgba(18,74,155,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4f7}
+.card h3{color:var(--brand-deep)}
+.card .icon{font-size:1.5rem;margin-bottom:.4rem;display:block}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.65rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.75rem;display:grid;place-items:center;font-weight:700;
+}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.9rem;
+  color:var(--muted);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;min-width:180px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.empty-note{color:var(--muted);font-size:.95rem;padding:1rem 0;display:none}
+/* articles */
+.article-card{display:flex;flex-direction:column;gap:.6rem}
+.article-card .meta{font-size:.82rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap}
+.article-card p{margin:0;font-size:.95rem;color:var(--muted)}
+.article-card .more{font-size:.9rem;font-weight:600;color:var(--brand-deep)}
+.article-card .more:hover{text-decoration:none;color:var(--brand)}
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--muted)}
+.faq-item.open .faq-a{padding-bottom:1.1rem}
+/* feedback & interaction */
+.interact-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.88rem;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px)}
+.mini-btn.liked{background:#ffeef0;border-color:#f5a3b0;color:#c92a4a}
+.mini-btn.saved{background:#fff6e8;border-color:#f0c489;color:#a05a12}
+/* form */
+.comment-form{display:grid;gap:.8rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;margin-top:1.2rem}
+.comment-form input,.comment-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;font:inherit;background:#fff;color:var(--ink);
+}
+.comment-form textarea{min-height:96px;resize:vertical}
+.comment-form input:focus,.comment-form textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem}
+.comment-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.comment-list strong{color:var(--brand-deep)}
+.comment-list small{color:var(--muted);margin-left:.5rem}
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,#4ea1ff);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 14px 34px rgba(18,74,155,.25);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);max-width:640px;margin:0 auto 1.3rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta-band .btn-primary:hover{background:#eaf2ff}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14)}
+/* footer */
+.site-footer{background:#0f213c;color:#c9d8ef;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c9d8ef}
+.site-footer a:hover{color:#fff}
+.foot-links{list-style:none;padding:0;margin:0}
+.foot-links li{margin-bottom:.45rem;font-size:.92rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+/* toast & modal & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#0f213c;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(15,33,60,.55);display:none;place-items:center;z-index:90;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal h3{color:var(--brand-deep)}
+.modal .close{float:right;border:0;background:none;font-size:1.3rem;color:var(--muted)}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,111,235,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-deep)}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;display:none;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .stats{grid-template-columns:1fr}
+  .hero-meta{gap:.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="天天在线 首页">
+      <span class="dot" aria-hidden="true">天</span>天天在线
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#service">在线服务</a></li>
+        <li><a href="#advantage">核心优势</a></li>
+        <li><a href="#scene">应用场景</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1><span>天天在线</span>，让每一天都稳稳连上你想要的世界</h1>
+        <p class="lead">天天在线是一个全天候稳定运行的在线服务平台。无论清晨的第一条消息、午间的协作会议，还是深夜的紧急处理，我们始终在线，为你提供秒级响应、可靠连接与安心的数据保护，把“随时可用”变成一种日常。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#service">了解在线服务 →</a>
+          <a class="btn btn-ghost" href="#scene">查看应用场景</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>99.99%</strong><span>服务可用率</span></div>
+          <div><strong>7×24</strong><span>全天候在线</span></div>
+          <div><strong>120ms</strong><span>平均响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1100&q=80" alt="天天在线团队成员围绕电脑开展全天候在线协作" loading="eager" width="1100" height="825">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据概览 -->
+  <section aria-label="平台数据概览" style="padding-top:1.6rem">
+    <div class="container">
+      <div class="stats">
+        <div><strong>320 万+</strong><span>日均在线连接</span></div>
+        <div><strong>8600 家</strong><span>合作企业与机构</span></div>
+        <div><strong>15 分钟</strong><span>人工客服接入</span></div>
+        <div><strong>34 项</strong><span>安全与合规检测</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 在线服务 -->
+  <section id="service">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">在线服务</span>
+        <h2>天天在线的六大在线服务能力</h2>
+        <p class="lead">我们把“在线”拆解成可感知的六项能力：连接、响应、协同、存储、防护与陪伴。每一项都围绕天天在线的使用体验持续打磨，让你在需要的时候，服务刚好就在。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon" aria-hidden="true">⚡</span>
+          <h3>即时在线接入</h3>
+          <p>打开即用，无需漫长等待。天天在线通过智能就近节点调度，让每一次接入都保持稳定流畅，弱网环境下也能自动切换线路。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">🛎️</span>
+          <h3>7×24 在线响应</h3>
+          <p>节假日不打烊，凌晨也在线。智能分流配合人工坐席，让常见问题在几分钟内得到答复，复杂问题也能有人跟进到底。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">🤝</span>
+          <h3>实时在线协同</h3>
+          <p>多人同时在线编辑与讨论，进度、批注与记录自动同步，让分散在各地的伙伴像坐在同一张桌子旁一样推进工作。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">☁️</span>
+          <h3>云端在线存储</h3>
+          <p>文件、资料与历史记录随时在线可取，多端自动同步，版本清晰可回溯，避免“找不到文件”的重复消耗。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">🔒</span>
+          <h3>多重在线防护</h3>
+          <p>传输加密、异常登录提醒与权限分级共同护航，让天天在线的每一次访问都更安心，敏感信息有迹可循。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">📈</span>
+          <h3>在线状态洞察</h3>
+          <p>用清晰的数据看板呈现连接质量与使用趋势，帮助团队提前发现瓶颈，把在线体验从“感觉还行”变成“看得见的好”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心优势 -->
+  <section id="advantage" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=80" alt="天天在线团队分析全天候在线服务的稳定性与安全指标" loading="lazy" width="1000" height="667">
+      </figure>
+      <div>
+        <span class="tag" style="display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand-deep);background:var(--brand-soft);border-radius:999px;padding:.28rem .85rem;margin-bottom:.8rem">核心优势</span>
+        <h2>为什么越来越多用户选择天天在线</h2>
+        <p class="lead">在“随时都要用”的时代，在线的价值不只是能不能连上，更在于连上之后是否稳定、是否可信、是否省心。天天在线把这三件事放在第一位。</p>
+        <ul class="checklist">
+          <li><strong>稳定优先：</strong>多节点冗余与自动容灾机制，让天天在线的高峰时段依旧从容。</li>
+          <li><strong>安全可查：</strong>关键操作留痕，权限分层管理，数据流转清晰透明。</li>
+          <li><strong>服务有温度：</strong>人工客服不“模板化”回复，真正帮你把问题解决到最后一公里。</li>
+          <li><strong>持续进化：</strong>每两周一次体验迭代，功能更新从真实使用反馈中来。</li>
+          <li><strong>成本可控：</strong>按需选择的方案组合，让个人与团队都能找到合适的在线入口。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 应用场景 -->
+  <section id="scene">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">应用场景</span>
+        <h2>天天在线在不同生活与工作场景中的样子</h2>
+        <p class="lead">从个人日常到团队协作，从家庭分享到跨区域办公，天天在线的身影总是出现在最需要连接的那一刻。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>远程办公与跨区协作</h3>
+          <p>分布在不同城市的团队成员，通过天天在线同步会议记录、共享资料与任务进度。在线状态一目了然，减少反复确认带来的时间损耗，让远程协作不再隔着一层屏幕。</p>
+        </article>
+        <article class="card">
+          <h3>家庭与朋友的日常连接</h3>
+          <p>白天忙于工作，晚上也想和远方的人聊上几句。天天在线让分享照片、发起通话、共看一段视频都变得顺手，连接不需要等待合适的时机。</p>
+        </article>
+        <article class="card">
+          <h3>小微商户的在线经营</h3>
+          <p>前台接待、订单确认与售后回访都在天天在线上完成。清晰的在线记录帮助商户随时掌握经营细节，也能在忙乱时段有条不紊。</p>
+        </article>
+        <article class="card">
+          <h3>在线学习与知识整理</h3>
+          <p>课程回放、笔记与练习资料统一在线保存，学习节奏由自己掌握。天天在线的资料同步能力，让更换设备也不丢失学习进度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">资讯动态</span>
+        <h2>关于天天在线的最新观察与动态</h2>
+        <p class="lead">这里有平台更新、体验优化与服务观察。按主题筛选，也可以直接搜索你关心的内容，看看天天在线最近都做了什么。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="update">平台更新</button>
+        <button class="chip" data-cat="story">用户故事</button>
+        <button class="chip" data-cat="guide">使用指南</button>
+        <div class="search-box">
+          <input type="search" id="newsSearch" placeholder="搜索资讯关键词…" aria-label="搜索资讯关键词">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="newsGrid">
+        <article class="card article-card" data-cat="update">
+          <div class="meta"><span>2026-12-01</span><span>平台更新</span></div>
+          <h3>天天在线完成新一轮稳定性优化</h3>
+          <p>针对晚间高峰时段，平台调整了调度策略与备用线路分配，长时间在高负载状态下运行的表现更为平稳。</p>
+          <a class="more" href="#news">阅读全文 →</a>
+        </article>
+        <article class="card article-card" data-cat="story">
+          <div class="meta"><span>2026-11-26</span><span>用户故事</span></div>
+          <h3>一位自由设计者的在线工作日常</h3>
+          <p>从提案沟通到交付确认，天天在线陪伴她完成一整个项目周期。她说，最大的变化是不再需要反复确认“你在吗”。</p>
+          <a class="more" href="#news">阅读全文 →</a>
+        </article>
+        <article class="card article-card" data-cat="guide">
+          <div class="meta"><span>2026-11-19</span><span>使用指南</span></div>
+          <h3>如何在弱网环境下保持流畅在线</h3>
+          <p>自动线路切换只是第一步，合理的权限设置与本地缓存策略，也能显著提升移动端在线的稳定体验。</p>
+          <a class="more" href="#news">阅读全文 →</a>
+        </article>
+        <article class="card article-card" data-cat="update">
+          <div class="meta"><span>2026-11-12</span><span>平台更新</span></div>
+          <h3>在线状态看板新增趋势对比视图</h3>
+          <p>团队管理者现在可以按周对比连接质量与响应时长，更快识别使用高峰，并针对性调整协作安排。</p>
+          <a class="more" href="#news">阅读全文 →</a>
+        </article>
+        <article class="card article-card" data-cat="story">
+          <div class="meta"><span>2026-11-05</span><span>用户故事</span></div>
+          <h3>小微商户的深夜售后时刻</h3>
+          <p>线上订单在深夜集中涌入，天天在线的在线记录与消息提醒，让商家第二天可以迅速理清头绪，不让客户久等。</p>
+          <a class="more" href="#news">阅读全文 →</a>
+        </article>
+        <article class="card article-card" data-cat="guide">
+          <div class="meta"><span>2026-10-28</span><span>使用指南</span></div>
+          <h3>给新用户的五分钟上手建议</h3>
+          <p>先设置好常用设备的在线权限，再熟悉资料同步与消息提醒，你会发现天天开头的第一天其实很轻松。</p>
+          <a class="more" href="#news">阅读全文 →</a>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的资讯，试试更换关键词或选择“全部”。</p>
+
+      <div class="interact-row" aria-label="互动操作">
+        <button class="mini-btn" id="likeBtn" aria-pressed="false">♥ 点赞 <span id="likeCount">128</span></button>
+        <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="mini-btn" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section aria-labelledby="voiceTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">用户之声</span>
+        <h2 id="voiceTitle">他们把天天在线，变成了日常的一部分</h2>
+        <p class="lead">来自不同城市、不同职业的使用反馈，是天天在线持续改进最直接的依据。</p>
+      </div>
+      <div class="grid grid-3">
+        <blockquote class="card">
+          <p>“以前最怕临时找资料，现在资料都在线上，打开就能用。天天在线最让我放心的是稳定，几乎没遇到过掉线。”</p>
+          <footer style="color:var(--muted);font-size:.9rem">—— 杭州 · 项目主管 林女士</footer>
+        </blockquote>
+        <blockquote class="card">
+          <p>“我们团队分布在三个城市，天天在线的协同功能帮我们把会议时间压缩了一半，在线记录也不再有人漏看。”</p>
+          <footer style="color:var(--muted);font-size:.9rem">—— 成都 · 产品经理 周先生</footer>
+        </blockquote>
+        <blockquote class="card">
+          <p>“凌晨处理售后的时候，能有人在线的感觉真的不一样。回复及时，态度也耐心，让小店的口碑慢慢攒了起来。”</p>
+          <footer style="color:var(--muted);font-size:.9rem">—— 泉州 · 店主 陈女士</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于天天在线的常见疑问解答</h2>
+        <p class="lead">点击问题即可展开答案，如果这里没有覆盖你的疑问，欢迎通过下方反馈入口告诉我们。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天天在线真的全天候可用吗？</button>
+          <div class="faq-a">是的。天天在线采用多节点冗余部署，节假日与深夜同样保持服务在线，并安排值班团队处理突发情况，保障全天候的连接体验。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线数据的安全性如何保障？</button>
+          <div class="faq-a">平台在传输与存储环节均采取加密措施，并支持异常登录提醒与权限分级管理。关键操作保留记录，方便随时核查，降低信息泄露风险。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端使用天天在线会卡顿吗？</button>
+          <div class="faq-a">天天在线针对移动端做了流式布局与弱网优化，会自动选择更合适的线路。多数场景下连接稳定，弱网时也会优先保证核心功能可用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人和团队都能使用吗？</button>
+          <div class="faq-a">可以。个人用户可以专注于资料同步与日常连接，团队用户还可以使用在线协同与状态洞察能力，按需选择合适的使用方式即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到问题多久能获得帮助？</button>
+          <div class="faq-a">常见问题通常可在几分钟内得到智能答复，需要人工介入时，服务团队一般会在 15 分钟内响应，并持续跟进直到问题解决。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系与反馈 -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">联系与反馈</span>
+        <h2>告诉我们你的在线体验</h2>
+        <p class="lead">你的每一条留言都会被认真阅读。无论是改进建议、使用疑问，还是想分享一段与天天在线的故事，都可以在这里留下。</p>
+      </div>
+
+      <form class="comment-form" id="commentForm" novalidate>
+        <div>
+          <label for="cName" style="font-weight:600">你的称呼</label>
+          <input id="cName" name="name" type="text" placeholder="请输入称呼" required>
+        </div>
+        <div>
+          <label for="cText" style="font-weight:600">留言内容</label>
+          <textarea id="cText" name="text" placeholder="聊聊你使用天天在线的感受或建议…" required></textarea>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="submit">提交留言</button>
+          <button class="btn btn-ghost" type="button" id="reportBtn">提交问题反馈</button>
+        </div>
+      </form>
+
+      <ul class="comment-list" id="commentList">
+        <li><strong>王先生</strong><small>2026-12-02</small><p style="margin:.4rem 0 0">希望在线状态看板能增加导出功能，方便我们周会时直接使用。</p></li>
+        <li><strong>李女士</strong><small>2026-11-29</small><p style="margin:.4rem 0 0">移动端体验比上个月顺滑了不少，弱网切换很及时，点赞。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="行动召唤" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <h2>让天天在线，成为你每天的稳定连接</h2>
+        <p>无论你此刻正在办公桌前、通勤路上，还是深夜的书房里，天天在线都在。现在开始，体验随时可用的在线服务。</p>
+        <a class="btn btn-primary" href="#contact">立即留言咨询</a>
+        <a class="btn btn-ghost" href="#service">再次查看服务能力</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>天天在线</h3>
+        <p style="font-size:.92rem">天天在线致力于提供全天候稳定可靠的在线服务，让连接更及时、协同更顺畅、每一天都更安心。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul class="foot-links">
+          <li><a href="#service">在线服务</a></li>
+          <li><a href="#advantage">核心优势</a></li>
+          <li><a href="#scene">应用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul class="foot-links">
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务时间</h3>
+        <ul class="foot-links">
+          <li>在线支持：7×24 小时</li>
+          <li>人工响应：15 分钟内</li>
+          <li>服务范围：全国</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天天在线 · 全天候在线服务平台</span>
+      <span>本页面内容为品牌展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">问题反馈</h3>
+    <p id="modalBody">感谢你的反馈。我们已收到你关于天天在线的问题描述，服务团队会尽快核实并回复。</p>
+  </div>
+</div>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+      var links=mainNav.querySelectorAll('a');
+      for(var i=0;i<links.length;i++){links[i].classList.remove('active');}
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 资讯筛选与搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#newsGrid .article-card');
+  var searchInput=document.getElementById('newsSearch');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var okCat=(activeCat==='all'||cat===activeCat);
+      var okKw=(kw===''||text.indexOf(kw)!==-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var n=128;
+  likeBtn.addEventListener('click',function(){
+    var liked=likeBtn.classList.toggle('liked');
+    n+=liked?1:-1;
+    likeCount.textContent=n;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢你的点赞':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var saved=saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    showToast(saved?'已收藏本页内容':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址');});
+    }else{
+      showToast('链接：'+url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('可复制本页链接，分享给朋友一起体验天天在线');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var ans=item.querySelector('.faq-a');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',isOpen?'true':'false');
+      ans.style.maxHeight=isOpen?(ans.scrollHeight+40)+'px':'0px';
+    });
+  });
+
+  /* 弹窗反馈 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    mask.classList.add('show');
+  }
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('问题反馈','感谢你的反馈。我们已收到你关于天天在线的问题描述，服务团队会尽快核实并回复。');
+  });
+
+  /* 留言提交 */
+  var commentForm=document.getElementById('commentForm');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nameEl=document.getElementById('cName');
+    var textEl=document.getElementById('cText');
+    var name=nameEl.value.trim();
+    var text=textEl.value.trim();
+    if(!name||!text){
+      showToast('请填写称呼与留言内容');
+      return;
+    }
+    var li=document.createElement('li');
+    var d=new Date();
+    var dateStr=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    li.innerHTML='<strong></strong><small>'+dateStr+'</small><p style="margin:.4rem 0 0"></p>';
+    li.querySelector('strong').textContent=name;
+    li.querySelector('p').textContent=text;
+    document.getElementById('commentList').prepend(li);
+    nameEl.value='';
+    textEl.value='';
+    showToast('留言已提交，感谢你的反馈');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 滚动高亮导航 */
+  var sections=['top','service','advantage','scene','news','faq','contact'];
+  var navLinks=mainNav.querySelectorAll('a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current='top';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos){current=id;}
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  });
+})();
+</script>
+</body>
+</html>
